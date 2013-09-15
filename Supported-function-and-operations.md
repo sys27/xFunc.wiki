@@ -10,6 +10,7 @@ ln(x) | [Ln.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressio
 log(x, base) | [Log.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Log.cs) | none
 root(x) | [Root.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Root.cs) | none
 sqrt(x) | [Sqrt.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sqrt.cs) | none
+exp(x) | [Exp.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Exp.cs) | e
 fact(x) | [Fact.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Fact.cs) | x!
 gcd(x, y) | [GCD.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/GCD.cs) | gcf(x, y); hcf(x, y)
 lcm(x, y) | [LCM.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/LCM.cs) | scm(x, y)
@@ -65,3 +66,10 @@ def(name, value) | [Define.cs](https://github.com/sys27/xFunc/blob/master/xFunc.
 undef(name) | [Undefine.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Undefine.cs) | none
 deriv(f, var) | [Derivate.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Derivate.cs) | deriv(f)
 simplify(exp) | [Simplify.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Simplify.cs) | none
+
+### Constants
+
+Name | Value | Alternative name
+--- | --- | ---
+pi | Math.Pi | π
+e | Math.E | exp(x)
