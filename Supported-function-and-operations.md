@@ -1,4 +1,6 @@
-### Maths
+## Maths
+
+### Common
 
 Function (Operation) | Class | Alternative input
 --- | --- | ---
