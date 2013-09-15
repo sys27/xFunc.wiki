@@ -78,10 +78,15 @@ e | Math.E | exp(x)
 
 ### Common
 
+Function (Operation) | Class | Alternative input
+--- | --- | ---
 not(x) | [Not.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/Not.cs) | !x
 x and y | [And.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/And.cs) | x & y
 x or y | [Or.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/Or.cs) | x &#124; y
-x xor y | [XOr.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/XOr.cs) | x ^ y
+x eq y | [Equality.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/Equality.cs) | x -> y; x => y
+x impl y | [Implication.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/Implication.cs) | x <-> y; x <=> y
+x nand y | [NAnd.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/NAnd.cs) | none
+x nor y | [NOr.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/NOr.cs) | none
 
 ### Constants
 
