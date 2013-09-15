@@ -36,9 +36,9 @@ tanh(x) | [Tan.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expres
 coth(x) | [Cot.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Coth.cs) | cth(x)
 sech(x) | [Sec.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Sech.cs) | none
 csch(x) | [Csc.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Csch.cs) | none
-arsinh(x) | [Arcsin.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Arsinh.cs) | none
-arcosh(x) | [Arccos.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Arcosh.cs) | none
-artanh(x) | [Arctan.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Artanh.cs) | none
-arcoth(x) | [Arccot.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Arcoth.cs) | none
+arsinh(x) | [Arcsin.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Arsinh.cs) | arsh(x)
+arcosh(x) | [Arccos.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Arcosh.cs) | arch(x)
+artanh(x) | [Arctan.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Artanh.cs) | arth(x)
+arcoth(x) | [Arccot.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Arcoth.cs) | arcth(x)
 arsech(x) | [Arcsec.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Arsech.cs) | none
 arcsch(x) | [Arccsc.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Arcsch.cs) | none
