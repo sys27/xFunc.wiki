@@ -1,5 +1,3 @@
-## Supported function and operations
-
 ### Maths
 
 Function (Operation) | Class | Alternative input
