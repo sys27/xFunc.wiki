@@ -42,3 +42,12 @@ artanh(x) | [Arctan.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/E
 arcoth(x) | [Arccot.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Arcoth.cs) | arcth(x)
 arsech(x) | [Arcsec.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Arsech.cs) | none
 arcsch(x) | [Arccsc.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Arcsch.cs) | none
+
+### Bitwise
+
+Function (Operation) | Class | Alternative input
+--- | --- | ---
+not(x) | [Not.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Bitwise/Not.cs) | none
+x and y | [And.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Bitwise/And.cs) | x & y
+x or y | [Or.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Bitwise/Or.cs) | x | y
+x xor y | [XOr.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Bitwise/XOr.cs) | none
