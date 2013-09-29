@@ -53,7 +53,7 @@ arcsch(x) | [Arccsc.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/E
 
 Function (Operation) | Class | Alternative input
 --- | --- | ---
-not(x) | [Not.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Bitwise/Not.cs) | none
+not(x) | [Not.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Bitwise/Not.cs) | ~x
 x and y | [And.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Bitwise/And.cs) | x & y
 x or y | [Or.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Bitwise/Or.cs) | x &#124; y
 x xor y | [XOr.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Bitwise/XOr.cs) | none
