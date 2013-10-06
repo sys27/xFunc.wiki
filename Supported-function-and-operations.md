@@ -60,11 +60,11 @@ x xor y | [XOr.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expres
 
 ### Additional
 
-Function (Operation) | Class | Alternative input
---- | --- | ---
+Function (Operation) | Class | Alternative input | Remarks
+--- | --- | --- | ---
 def(name, value) | [Define.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Define.cs) | name := value
 undef(name) | [Undefine.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Undefine.cs) | none
-deriv(f, var) | [Derivate.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Derivate.cs) | none
+deriv(f, var) | [Derivate.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Derivate.cs) | none | Also you can use this function with one parameter (an expression), "var" = "x". Example, deriv(sin(x)).
 simplify(exp) | [Simplify.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Simplify.cs) | none
 
 ### Constants
