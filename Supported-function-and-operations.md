@@ -60,7 +60,7 @@ x xor y | [XOr.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expres
 
 ### Additional
 
-Function (Operation) | Class | Alternative input | Remarks
+Function | Class | Alternative input | Remarks
 --- | --- | --- | ---
 def(name, value) | [Define.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Define.cs) | name := value
 undef(name) | [Undefine.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Undefine.cs) | none
