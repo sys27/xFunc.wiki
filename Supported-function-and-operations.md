@@ -17,7 +17,7 @@ lcm(x, y) | [LCM.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expr
 
 ### Trigonometric and inverse
 
-Function (Operation) | Class | Alternative input
+Function | Class | Alternative input
 --- | --- | ---
 sin(x) | [Sin.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Sin.cs) | none
 cos(x) | [Cos.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Cos.cs) | none
@@ -34,7 +34,7 @@ arccsc(x) | [Arccsc.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/E
 
 ### Hyperbolic and inverse
 
-Function (Operation) | Class | Alternative input
+Function | Class | Alternative input
 --- | --- | ---
 sinh(x) | [Sin.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Sinh.cs) | sh(x)
 cosh(x) | [Cos.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Cosh.cs) | ch(x)
