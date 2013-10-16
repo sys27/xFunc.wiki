@@ -36,18 +36,18 @@ arccsc(x) | [Arccsc.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/E
 
 Function | Class | Alternative input
 --- | --- | ---
-sinh(x) | [Sin.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Sinh.cs) | sh(x)
-cosh(x) | [Cos.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Cosh.cs) | ch(x)
-tanh(x) | [Tan.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Tanh.cs) | th(x)
-coth(x) | [Cot.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Coth.cs) | cth(x)
-sech(x) | [Sec.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Sech.cs) | none
-csch(x) | [Csc.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Csch.cs) | none
-arsinh(x) | [Arcsin.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Arsinh.cs) | arsh(x)
-arcosh(x) | [Arccos.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Arcosh.cs) | arch(x)
-artanh(x) | [Arctan.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Artanh.cs) | arth(x)
-arcoth(x) | [Arccot.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Arcoth.cs) | arcth(x)
-arsech(x) | [Arcsec.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Arsech.cs) | none
-arcsch(x) | [Arccsc.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trigonometric/Arcsch.cs) | none
+sinh(x) | [Sin.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Hyperbolic/Sinh.cs) | sh(x)
+cosh(x) | [Cos.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Hyperbolic/Cosh.cs) | ch(x)
+tanh(x) | [Tan.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Hyperbolic/Tanh.cs) | th(x)
+coth(x) | [Cot.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Hyperbolic/Coth.cs) | cth(x)
+sech(x) | [Sec.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Hyperbolic/Sech.cs) | none
+csch(x) | [Csc.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Hyperbolic/Csch.cs) | none
+arsinh(x) | [Arcsin.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Hyperbolic/Arsinh.cs) | arsh(x)
+arcosh(x) | [Arccos.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Hyperbolic/Arcosh.cs) | arch(x)
+artanh(x) | [Arctan.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Hyperbolic/Artanh.cs) | arth(x)
+arcoth(x) | [Arccot.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Hyperbolic/Arcoth.cs) | arcth(x)
+arsech(x) | [Arcsec.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Hyperbolic/Arsech.cs) | none
+arcsch(x) | [Arccsc.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Hyperbolic/Arcsch.cs) | none
 
 ### Bitwise
 
