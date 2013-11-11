@@ -2,5 +2,13 @@ To build libraries you have to have .Net Framework 2.0 or higher (recommended .N
 
 1. Download a source code from [GitHub.com](https://github.com/sys27/xFunc), [CodePlex.com](https://xfunc.codeplex.com/SourceControl/latest), [SourceForge.net](https://sourceforge.net/p/xfunc/code/ci/master/tree/), [BitBucket.org](https://bitbucket.org/sys_27/xfunc/src) or clone via git.
 2. Open an appropriate solution. Example: "xFunc (Libs for .Net 4.0).sln".
-3. Disable Assembly Signing, Project -> Properties -> Signing -> uncheck "Sing the assembly".
+3. Disable Assembly Signing, Project -> Properties -> Signing -> uncheck "Sing the assembly" or remove the following code from *.csproj files:
+```xml
+<PropertyGroup>
+  <SignAssembly>true</SignAssembly>
+</PropertyGroup>
+<PropertyGroup>
+  <AssemblyOriginatorKeyFile>..\key.pfx</AssemblyOriginatorKeyFile>
+</PropertyGroup>
+```
 4. Build.
