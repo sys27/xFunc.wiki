@@ -51,6 +51,14 @@ arcoth(x) | [Arccot.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/E
 arsech(x) | [Arcsec.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Hyperbolic/Arsech.cs) | none
 arcsch(x) | [Arccsc.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Hyperbolic/Arcsch.cs) | none
 
+### Matrix
+
+Function | Class | Alternative input
+--- | --- | ---
+determinant(matrix) | [Determinant.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Matrices/Determinant.cs) | det(matrix)
+transpose(matrix/vector) | [Transpose.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Matrices/Transpose.cs) | none
+inverse(matrix) | [Inverse.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Matrices/Inverse.cs) | none
+
 ### Bitwise
 
 Function (Operation) | Class | Alternative input
