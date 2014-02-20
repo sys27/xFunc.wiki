@@ -55,7 +55,7 @@ arcsch(x) | [Arccsc.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/E
 
 Function | Class | Alternative input | Remarks
 --- | --- | --- | ---
-{exp, exp} | [Vector.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Matrices/Vector.cs) | none | Created a vector.
+{exp, exp} | [Vector.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Matrices/Vector.cs) | none | Creates a vector.
 {{exp, exp}, {exp, exp}} | [Matrix.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Matrices/Matrix.cs) | none | Creates a matrix.
 determinant(matrix) | [Determinant.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Matrices/Determinant.cs) | det(matrix)
 transpose(matrix/vector) | [Transpose.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Matrices/Transpose.cs) | none
