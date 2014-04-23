@@ -17,6 +17,7 @@ xFunc is a simple and easy to use application that allows you to build mathemati
 [Supported functions and operations](https://github.com/sys27/xFunc/wiki/Supported-function-and-operations)<br>
 [How to build libraries](https://github.com/sys27/xFunc/wiki/How-to-build-libraries)<br>
 [How to contribute](https://github.com/sys27/xFunc/wiki/How-to-contribute)
+[Coding Guidelines](https://github.com/sys27/xFunc/wiki/Coding-Guidelines)
 
 ### More:
 
