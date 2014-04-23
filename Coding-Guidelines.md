@@ -25,3 +25,5 @@
 	* Source files should be given the name of the public type in the file.
 	* Class members should be grouped logically.
 	* Using statements should be before the namespace declaration.
+
+[C# Coding Conventions (MSDN)](http://msdn.microsoft.com/en-us/library/ff926074.aspx)
