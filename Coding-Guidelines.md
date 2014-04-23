@@ -5,6 +5,7 @@
 * Braces are not used for single statement blocks immediately following a `for`, `foreach`, `if`, `do`, etc. The single statement block should always be on the following line and indented by four spaces.
 * Each file should start with a copyright notice. You don’t want to use triple-slash doc comments.
 * All methods should use XML doc comments. For internal dev comments, the tag should be used.
+* Use implicit typing for local variables when the type of the variable is obvious from the right side of the assignment, or when the precise type is not important.
 * Spaces:
     * Do use a single space after a comma between function arguments.
     * Do not use a space after the parenthesis and function arguments.
