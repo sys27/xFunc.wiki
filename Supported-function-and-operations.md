@@ -70,6 +70,28 @@ x and y | [And.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expres
 x or y | [Or.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Bitwise/Or.cs) | x &#124; y
 x xor y | [XOr.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Bitwise/XOr.cs) | none
 
+### Programming
+
+Function (Operation) | Class | Alternative input
+--- | --- | ---
++= | [AddAssign.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/AddAssign.cs) | none
+&amp;&amp; | [And.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/And.cs) | none
+-- | [Dec.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/Dec.cs) | none
+/= | [DivAssign.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/DivAssign.cs) | none
+== | [Equal.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/Equal.cs) | none
+for(body, init, cond, iter) | [For.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/For.cs) | none
+&gt;= | [GreaterOrEqual.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/GreaterOrEqual.cs) | none
+&gt; | [GreaterThan.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/GreaterThan.cs) | none
+if(cond, than, else) | [If.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/If.cs) | if(cond, than)
+++ | [Inc.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/Inc.cs) | none
+&lt;= | [LessOrEqual.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/LessOrEqual.cs) | none
+&lt; | [LessThan.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/LessThan.cs) | none
+*= | [MulAssign.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/MulAssign.cs) | none
+!= | [NotEqual.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/NotEqual.cs) | none
+&#124;&#124; | [Or.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/Or.cs) | none
+-= | [SubAssign.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/SubAssign.cs) | none
+while(body, cond) | [While.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/While.cs) | none
+
 ### Additional
 
 Function | Class | Alternative input | Remarks
