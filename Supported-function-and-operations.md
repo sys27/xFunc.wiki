@@ -107,6 +107,10 @@ Name | Value | Alternative name
 --- | --- | ---
 pi | Math.Pi | π
 e | Math.E | exp(x)
+g | 9.80665 | none
+c | 299792458 | none
+true | 1 | none
+false | 0 | none
 
 ## Logics
 
