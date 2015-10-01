@@ -7,15 +7,13 @@
 * All methods should use XML doc comments. For internal dev comments, the tag should be used.
 * Use implicit typing for local variables when the type of the variable is obvious from the right side of the assignment, or when the precise type is not important.
 * Spaces:
-    * Do use a single space after a comma between function arguments.
     * Do not use a space after the parenthesis and function arguments.
     * Do not use spaces between a function name and parenthesis.
-    * Do not use spaces inside brackets.
     * Do use a single space before flow control statements.
     * Do use a single space before and after binary operators.
     * Do not use a space before a semi-colon. Do use a space after a semi-colon if there is more on the same line.
 * Naming:
-	* Do not use an underscore prefix for member variables, e.g. `_foo`.
+	* Do not use an underscore prefix for member variables, e.g. `_foo` (exception: CLS Compatibility - CLSComplaintAttribute, naming: warning CS3005: Identifier 'bla-bla-blah' differing only in case is not CLS-compliant, [Naming conventions (MSDN)](https://msdn.microsoft.com/en-us/library/12a7a7h3(v=vs.110).aspx#naming)).
 	* Do use camelCasing for member variables (first word all lowercase, subsequent words initial uppercase).
 	* Do use camelCasing for parameters.
 	* Do use camelCasing for local variables.
