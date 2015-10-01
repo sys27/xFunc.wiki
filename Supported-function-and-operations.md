@@ -1,4 +1,5 @@
 ## Maths
+##### (Maths and Logics are combined from xFunc 3)
 
 ### Common
 
@@ -61,7 +62,7 @@ determinant(matrix) | [Determinant.cs](https://github.com/sys27/xFunc/blob/maste
 transpose(matrix/vector) | [Transpose.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Matrices/Transpose.cs) | none
 inverse(matrix) | [Inverse.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Matrices/Inverse.cs) | none
 
-### Bitwise
+### Bitwise And Logical
 
 Function (Operation) | Class | Alternative input
 --- | --- | ---
@@ -69,6 +70,10 @@ not(x) | [Not.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Express
 x and y | [And.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Bitwise/And.cs) | x & y
 x or y | [Or.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Bitwise/Or.cs) | x &#124; y
 x xor y | [XOr.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Bitwise/XOr.cs) | none
+x eq y | [Equality.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/Equality.cs) | x -> y; x => y
+x impl y | [Implication.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/Implication.cs) | x <-> y; x <=> y
+x nand y | [NAnd.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/NAnd.cs) | none
+x nor y | [NOr.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/NOr.cs) | none
 
 ### Programming
 
@@ -109,26 +114,3 @@ pi | Math.Pi | π
 e | Math.E | exp(x)
 g | 9.80665 | none
 c | 299792458 | none
-true | 1 | none
-false | 0 | none
-
-## Logics
-
-### Common
-
-Function (Operation) | Class | Alternative input
---- | --- | ---
-not(x) | [Not.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/Not.cs) | !x
-x and y | [And.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/And.cs) | x & y
-x or y | [Or.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/Or.cs) | x &#124; y
-x eq y | [Equality.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/Equality.cs) | x -> y; x => y
-x impl y | [Implication.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/Implication.cs) | x <-> y; x <=> y
-x nand y | [NAnd.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/NAnd.cs) | none
-x nor y | [NOr.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/NOr.cs) | none
-
-### Constants
-
-Name | Value | Alternative name
---- | --- | ---
-true | true | t
-false | false | f
