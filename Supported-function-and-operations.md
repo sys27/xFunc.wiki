@@ -12,8 +12,8 @@ log(base, x) | [Log.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/E
 root(x) | [Root.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Root.cs) | none
 sqrt(x) | [Sqrt.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sqrt.cs) | none
 exp(x) | [Exp.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Exp.cs) | e
-sum(body*, from, to*, inc, var) | [Sum.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sum.cs) | none | * - are required parameters.
-product(body*, from, to*, inc, var) | [Product.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Product.cs) | none | * - are required parameters.
+sum(body\*, from, to\*, inc, var) | [Sum.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sum.cs) | none | * - are required parameters.
+product(body\*, from, to\*, inc, var) | [Product.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Product.cs) | none | * - are required parameters.
 fact(x) | [Fact.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Fact.cs) | x!
 gcd(x, y) | [GCD.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/GCD.cs) | gcf(x, y); hcf(x, y) | Also you can use more than 2 parameters. Example, gcd(4, 8, 16)
 lcm(x, y) | [LCM.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/LCM.cs) | scm(x, y) | Also you can use more than 2 parameters. Example, lcm(4, 8, 16)
