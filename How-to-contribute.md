@@ -4,5 +4,5 @@
 
 ### For development you need:
 1. .Net Framework 4.0 or higher.
-2. Visual Studio 2012 or higher (any edition).
+2. Visual Studio 2015 or higher (any edition).
 3. Git client.
