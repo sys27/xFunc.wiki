@@ -1,6 +1,3 @@
-## Maths
-##### (Maths and Logics are combined from xFunc 3)
-
 ### Common
 
 Function (Operation) | Class | Alternative input | Remarks
