@@ -48,12 +48,23 @@ arcoth(x) | [Arccoth.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/
 arsech(x) | [Arcsech.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Hyperbolic/Arsech.cs) | none
 arcsch(x) | [Arccsch.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Hyperbolic/Arcsch.cs) | none
 
+### Complex Numbers
+
+Function (Operation) | Class | Alternative input
+--- | --- | ---
+a + bi | [ComplexNumber.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/ComplexNumbers/ComplexNumber.cs) | a + b°
+conjugate(x) | [Conjugate.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ComplexNumbers/Conjugate.cs) | none
+im(x) | [Im.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ComplexNumbers/Im.cs) | imaginary(x)
+phase(x) | [Phase.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ComplexNumbers/Phase.cs) | none
+re(x) | [Re.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ComplexNumbers/Re.cs) | real(x)
+reciprocal(x) | [Reciprocal.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ComplexNumbers/Reciprocal.cs) | none
+
 ### Matrix
 
-Function | Class | Alternative input | Remarks
---- | --- | --- | ---
-{exp, exp} | [Vector.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Matrices/Vector.cs) | none | Creates a vector.
-{{exp, exp}, {exp, exp}} | [Matrix.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Matrices/Matrix.cs) | none | Creates a matrix.
+Function | Class | Alternative input
+--- | --- | ---
+{exp, exp} | [Vector.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Matrices/Vector.cs) | none
+{{exp, exp}, {exp, exp}} | [Matrix.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Matrices/Matrix.cs) | none 
 determinant(matrix) | [Determinant.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Matrices/Determinant.cs) | det(matrix)
 transpose(matrix/vector) | [Transpose.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Matrices/Transpose.cs) | none
 inverse(matrix) | [Inverse.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Matrices/Inverse.cs) | none
