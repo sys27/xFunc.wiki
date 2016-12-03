@@ -3,16 +3,30 @@
 Function (Operation) | Class | Alternative input | Remarks
 --- | --- | --- | ---
 abs(x) | [Abs.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Abs.cs) | none
+x + y | [Add.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Add.cs) | none
+ceil(x) | [Ceil.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Ceil.cs) | none
+name := value | [Define.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Define.cs) | f(x) := sin(x), def(name, value)
+deriv(f*, var, point) | [Derivate.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Derivate.cs) | none | * - is required parameter. Defaults: var = "x", point = null.
+x / y | [Div.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Div.cs) | none 
+exp(x) | [Exp.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Exp.cs) | e
+x! | [Fact.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Fact.cs) | fact(x)
+floor(x) | [Floor.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Floor.cs) | none
+gcd(x, y) | [GCD.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/GCD.cs) | gcf(x, y); hcf(x, y) | Also you can use more than 2 parameters. Example, gcd(4, 8, 16)
+lb(x) | [Lb.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Lb.cs) | log2(x)
+lcm(x, y) | [LCM.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/LCM.cs) | scm(x, y) | Also you can use more than 2 parameters. Example, lcm(4, 8, 16)
 lg(x) | [Lg.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Lg.cs) | none
 ln(x) | [Ln.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Ln.cs) | none
-lb(x) | [Lb.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Lb.cs) | log2(x)
 log(base, x) | [Log.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Log.cs) | none
-root(x) | [Root.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Root.cs) | none
+x % y | [Mod.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Mod.cs) | mod(x, y)
+x * y | [Mul.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Mul.cs) | none
+x ^ y | [Pow.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Pow.cs) | none 
+root(x) | [Root.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Root.cs) | none 
+round(x, y) | [Round.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Round.cs) | none 
+simplify(exp) | [Simplify.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Simplify.cs) | none
 sqrt(x) | [Sqrt.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sqrt.cs) | none
-exp(x) | [Exp.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Exp.cs) | e
-fact(x) | [Fact.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Fact.cs) | x!
-gcd(x, y) | [GCD.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/GCD.cs) | gcf(x, y); hcf(x, y) | Also you can use more than 2 parameters. Example, gcd(4, 8, 16)
-lcm(x, y) | [LCM.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/LCM.cs) | scm(x, y) | Also you can use more than 2 parameters. Example, lcm(4, 8, 16)
+x - y | [Sub.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sub.cs) | none
+-x | [UnaryMinus.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/UnaryMinus.cs) | none
+undef(name) | [Undefine.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Undefine.cs) | none
 
 ### Trigonometric and inverse
 
@@ -114,20 +128,11 @@ if(cond, than, else) | [If.cs](https://github.com/sys27/xFunc/tree/master/xFunc.
 -= | [SubAssign.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/SubAssign.cs) | none
 while(body, cond) | [While.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/While.cs) | none
 
-### Additional
-
-Function | Class | Alternative input | Remarks
---- | --- | --- | ---
-def(name, value) | [Define.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Define.cs) | name := value
-undef(name) | [Undefine.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Undefine.cs) | none
-deriv(f, var) | [Derivate.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Derivate.cs) | none | Also you can use this function with one parameter (an expression), "var" = "x". Example, deriv(sin(x)).
-simplify(exp) | [Simplify.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Simplify.cs) | none
-
 ### Constants
 
 Name | Value | Alternative name
 --- | --- | ---
 pi | Math.Pi | π
 e | Math.E | exp(x)
-g | 9.80665 | none
-c | 299792458 | none
+g | 9.80665
+c | 299792458
