@@ -91,7 +91,11 @@ avg(params...) | [Avg.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths
 min(params...) | [Min.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Statistical/Min.cs) | min({vector})
 max(params...) | [Max.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Statistical/Max.cs) | max({vector})
 product(params...) | [Product.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Statistical/Product.cs) | product({vector})
+stdev(params...) | [Stdev.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Statistical/Stdev.cs) | stdev({vector})
+stdevp(params...) | [Stdevp.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Statistical/Stdevp.cs) | stdevp({vector})
 sum(params...) | [Sum.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Statistical/Sum.cs) | sum({vector})
+var(params...) | [Var.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Statistical/Var.cs) | var({vector})
+varp(params...) | [Varp.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Statistical/Varp.cs) | varp({vector})
 
 ### Bitwise And Logical
 
