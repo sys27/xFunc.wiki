@@ -1,1 +1,1 @@
-TODO
+The current article covers parsing process (basic concepts) which is used in xFunc.
