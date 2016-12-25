@@ -4,6 +4,8 @@ This process includes the following steps:
 * Lexical analysis
 * Syntactic analysis
 
+![Main Flow](https://raw.githubusercontent.com/wiki/sys27/xFunc/images/main_flow.png)
+
 #### Lexical analysis
 
 The lexical analysis is the process of converting a sequence of characters into a sequence of tokens. The lexical analysis is represented by the [Lexer](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Lexer.cs) class. All supported tokens are placed in [xFunc.Maths.Tokens](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Tokens) namespace.
