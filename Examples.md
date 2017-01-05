@@ -50,4 +50,24 @@ var processor = new Processor();
 processor.Differentiate("2y", new Variable("y")); // will return "y ^ 2"
 ```
 
-TODO
+### Lexer
+
+**Tokenize:**
+
+Converts specified string to list of tokens (token will implement `IToken` interface).
+
+```csharp
+var lexer = new Lexer();
+lexer.Tokenize("sin(x)"); // ["sine", "open bracket", "x", "close bracket"]
+```
+
+### Parser
+
+**Parse:**
+
+The `Parse` method builds expression tree based on list of tokens (you can get it from lexer).
+
+```csharp
+var parser = new Parser();
+parser.Parse(tokens); // will return the expression tree
+```
