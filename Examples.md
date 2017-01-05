@@ -40,14 +40,14 @@ processor.Simplify("arcsin(sin(x))"); // will return simplified expression = "x"
 
 ```csharp
 var processor = new Processor();
-processor.Differentiate("2x"); // will return "x ^ 2"
+processor.Differentiate("2x"); // will return "2"
 ```
 
 You can specified variable (default is "x") of differentiation:
 
 ```csharp
 var processor = new Processor();
-processor.Differentiate("2y", new Variable("y")); // will return "y ^ 2"
+processor.Differentiate("2y", new Variable("y")); // will return "2"
 ```
 
 ### Lexer
