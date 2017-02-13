@@ -4,7 +4,7 @@ This process includes the following steps:
 * Lexical analysis
 * Syntactic analysis
 
-![Main Flow](https://raw.githubusercontent.com/wiki/sys27/xFunc/images/main_flow.png)
+[![Main Flow](https://raw.githubusercontent.com/wiki/sys27/xFunc/images/main_flow.png)](https://raw.githubusercontent.com/wiki/sys27/xFunc/images/main_flow.png)
 
 #### Lexical analysis
 
@@ -18,7 +18,7 @@ The lexer uses regular expressions to match strings to tokens.
 
 The parsing is the process of analyzing sequence of tokens and building expression tree. The syntactic analysis is represented by the [Parser](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Parser.cs) class. All supported expressions are placed in [xFunc.Maths.Expressions](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions) namespace.
 
-UML
+[![Lexer UML Class Diagram](https://raw.githubusercontent.com/wiki/sys27/xFunc/images/lexer_uml.png)](https://raw.githubusercontent.com/wiki/sys27/xFunc/images/lexer_uml.png)
 
 The parser converts list of tokens from infix notation to Reverse Polish notation. It allows us to get rid of brackets and determine the priority of operators. Then tokens list (RPN) is converted to expression tree (to convert token to expression parses uses [IExpressionFactory](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/IExpressionFactory.cs)).
 
