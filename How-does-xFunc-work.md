@@ -24,6 +24,8 @@ The parser converts list of tokens from infix notation to Reverse Polish notatio
 
 #### Expression Factory
 
+The expression factory is required part of parsing process. It creates (converts) lexer tokens from expression objects.
+
 #### Processor
 
 The main entry point of library is the [Processor](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Processor.cs) class. It combines all features from different classes.
