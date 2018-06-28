@@ -27,6 +27,7 @@ sqrt(x) | [Sqrt.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expre
 x - y | [Sub.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sub.cs)
 -x | [UnaryMinus.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/UnaryMinus.cs)
 undef(name) | [Undefine.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Undefine.cs)
+sign(x) | [Sign.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sign.cs)
 
 ### Trigonometric and inverse
 
