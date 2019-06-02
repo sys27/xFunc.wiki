@@ -5,6 +5,7 @@
 * `Parser` was simplified, part of code moved to `ExpressionFactory` (see [#216](https://github.com/sys27/xFunc/issues/216)).
 * `LexerException` -> `TokenizeException` (see [#216](https://github.com/sys27/xFunc/issues/216)).
 * `ParserException` -> `ParseException` (see [#216](https://github.com/sys27/xFunc/issues/216)).
+* The `DoSimplify` property was removed (see [#220](https://github.com/sys27/xFunc/issues/220)).
 
 ## xFunc 3.5.0
 
