@@ -1,10 +1,10 @@
 ## xFunc 3.7.0
 
-* All internal constructors of expression was removed.
-* `ExpressionFactory` was reworked.
-* `Parser` was simplified, part of code moved to `ExpressionFactory`.
-* `LexerException` -> `TokenizeException`.
-* `ParserException` -> `ParseException`.
+* All internal constructors of expression was removed (see [#216](https://github.com/sys27/xFunc/issues/216)).
+* `ExpressionFactory` was reworked (see [#216](https://github.com/sys27/xFunc/issues/216)).
+* `Parser` was simplified, part of code moved to `ExpressionFactory` (see [#216](https://github.com/sys27/xFunc/issues/216)).
+* `LexerException` -> `TokenizeException` (see [#216](https://github.com/sys27/xFunc/issues/216)).
+* `ParserException` -> `ParseException` (see [#216](https://github.com/sys27/xFunc/issues/216)).
 
 ## xFunc 3.5.0
 
