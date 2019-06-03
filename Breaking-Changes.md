@@ -8,7 +8,7 @@
 
 ## xFunc 3.6.0
 
-* `MinParameters`, `MaxParameters`, `ParametersCount` moved from `IExpression` to `IFunctionExpression`.
+* `MinParameters`, `MaxParameters`, `ParametersCount` moved from `IExpression` to `IFunctionExpression` (see [#211](https://github.com/sys27/xFunc/issues/211)).
 
 ## xFunc 3.5.0
 
