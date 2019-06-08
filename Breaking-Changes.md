@@ -5,6 +5,7 @@
 * `LexerException` -> `TokenizeException` (see [#216](https://github.com/sys27/xFunc/issues/216)).
 * `ParserException` -> `ParseException` (see [#216](https://github.com/sys27/xFunc/issues/216)).
 * The `DoSimplify` property was removed (see [#220](https://github.com/sys27/xFunc/issues/220)).
+* The setter for `Type` property of `Parameter` was removed.
 
 ## xFunc 3.6.0
 
