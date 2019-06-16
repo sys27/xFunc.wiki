@@ -8,6 +8,7 @@
 * The setter for `Type` property of `Parameter` was removed.
 * `Parameter` cannot contain `null` value (see [#222](https://github.com/sys27/xFunc/issues/222)).
 * The value of `Parameter` (Constant or ReadOnly) cannot be changed (see [#222](https://github.com/sys27/xFunc/issues/222)).
+* Max/MinParameters are removed (see [#223](https://github.com/sys27/xFunc/issues/223)).
 
 ## xFunc 3.6.0
 
