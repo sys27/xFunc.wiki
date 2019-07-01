@@ -1,3 +1,7 @@
+## xFunc 3.8.0
+
+* The `ReadOnlyCollection<IToken> tokens` parameter is removed from Token Factories (see [#218](https://github.com/sys27/xFunc/issues/218)).
+
 ## xFunc 3.7.0
 
 * All internal constructors of expression was removed (see [#216](https://github.com/sys27/xFunc/issues/216)).
