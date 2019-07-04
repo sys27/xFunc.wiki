@@ -1,4 +1,4 @@
-## xFunc 3.8.0
+## xFunc 4.0.0
 
 * The `ReadOnlyCollection<IToken> tokens` parameter is removed from Token Factories (see [#218](https://github.com/sys27/xFunc/issues/218)).
 
