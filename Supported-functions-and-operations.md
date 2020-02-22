@@ -21,7 +21,7 @@ x % y | [Mod.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressi
 x * y | [Mul.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Mul.cs)
 x ^ y | [Pow.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Pow.cs) 
 root(x) | [Root.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Root.cs) 
-round(x, y) | [Round.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Round.cs) | y - is optional
+round(x, y) | [Round.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Round.cs) | | y - is optional
 simplify(exp) | [Simplify.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Simplify.cs)
 sqrt(x) | [Sqrt.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sqrt.cs)
 x - y | [Sub.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sub.cs)
