@@ -27,6 +27,8 @@ var processor = new Processor();
 processor.Solve<NumberResult>("2 + 2"); // will return 4.0 (double)
 ```
 
+_Note: The `Solve` method automatically simplify expression, to control this behavior you can use `simplify` argument._
+
 **Simplify:**
 
 ```csharp
