@@ -11,8 +11,6 @@ var processor = new Processor();
 processor.Parse("2 + 2"); // will return the expression tree
 ```
 
-_Note: The `Parse` method automatically simplify expression, to control this behavior you can use `DoSimplify` property._
-
 **Solve:**
 
 This method will parse string expression (like `Parse` method) and then calculate it (returns object which implements `IResult` interface). 
