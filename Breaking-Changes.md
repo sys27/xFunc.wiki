@@ -1,6 +1,29 @@
 ## xFunc 4.0.0
 
-* The `ReadOnlyCollection<IToken> tokens` parameter is removed from Token Factories (see [#218](https://github.com/sys27/xFunc/issues/218)).
+* The grammar is changed: 
+  * it is no longer "validated" by lexer/post processing, now it is a part of parsing process.
+  * `:=`, `+=`, `-=`, `*-`, `/=`, `def`, `undef` operators are statments now (so, they cannot be used as a parameter of any expression, execpt: 'for', 'while', 'if' or standalone usage).
+  * `for`, `while`, `if` functions are statments now.
+  * the `^` operator is right-associative (see [#244](https://github.com/sys27/xFunc/issues/244)).
+  * `vector`/`matrix` prefix is no longer required to create a vector/matrix, like: `{1, 2}`.
+  * functions should use parentheses (`(`, `)`), `{`, `}` is no longer supported.
+* The lexer post processing is removed.
+* The lexer factories are removed.
+* `BooleanToken` is replaced by `KeywordToken`.
+* `ComplexNumberToken` is removed (it is a part of parser now).
+* `FunctionToken`, `VariableToken` are replaced by `IdToken`.
+* `OperationTokne` -> `OperatorToken`.
+* `OperatorToken`, `SymbolToken` and `KeywordToken` are singletons.
+* `Functions`, `Symbols`, `Operators` enums are removed.
+* `UserFunctionToken` are removed.
+* Several operator tokens are moved to keywords.
+* The expression factory is removed (moved to parser as internal part).
+* Changed validation in expression constructors (no nulls, no empty arrays, strict parameter count).
+* `IFunctionExpression` is removed.
+* Changer order of parameters in `Log` constructor.
+* Removed support for `.NET Framework`. `xFunc.Maths`/`xFunc.UnitConverters` is [.NET Standard 2.1](https://docs.microsoft.com/en-us/dotnet/standard/net-standard).
+* Removed Ukranian localization.
+* xFunc UI moved to .NET Core 3.1.
 
 ## xFunc 3.7.0
 
