@@ -11,9 +11,9 @@ x / y | [Div.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressi
 exp(x) | [Exp.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Exp.cs) | e
 x! | [Fact.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Fact.cs) | fact(x)
 floor(x) | [Floor.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Floor.cs)
-gcd(x, y) | [GCD.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/GCD.cs) | gcf(x, y); hcf(x, y) | Also you can use more than 2 parameters. Example, gcd(4, 8, 16)
+gcd(x, y) | [GCD.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/GCD.cs) | gcf(x, y); hcf(x, y) | Also you can use more than 2 parameters. Example: gcd(4, 8, 16)
 lb(x) | [Lb.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Lb.cs) | log2(x)
-lcm(x, y) | [LCM.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/LCM.cs) | scm(x, y) | Also you can use more than 2 parameters. Example, lcm(4, 8, 16)
+lcm(x, y) | [LCM.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/LCM.cs) | scm(x, y) | Also you can use more than 2 parameters. Example: lcm(4, 8, 16)
 lg(x) | [Lg.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Lg.cs)
 ln(x) | [Ln.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Ln.cs)
 log(base, x) | [Log.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Log.cs)
@@ -21,7 +21,7 @@ x % y | [Mod.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressi
 x * y | [Mul.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Mul.cs)
 x ^ y | [Pow.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Pow.cs) 
 root(x) | [Root.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Root.cs) 
-round(x, y) | [Round.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Round.cs) 
+round(x, y) | [Round.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Round.cs) | y - is optional
 simplify(exp) | [Simplify.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Simplify.cs)
 sqrt(x) | [Sqrt.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sqrt.cs)
 x - y | [Sub.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sub.cs)
