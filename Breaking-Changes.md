@@ -24,6 +24,7 @@
 * Removed support for `.NET Framework`. `xFunc.Maths`/`xFunc.UnitConverters` is [.NET Standard 2.1](https://docs.microsoft.com/en-us/dotnet/standard/net-standard).
 * Removed Ukranian localization.
 * xFunc UI moved to .NET Core 3.1.
+* `CLSCompliant` is removed.
 
 ## xFunc 3.7.0
 
