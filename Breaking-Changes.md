@@ -25,6 +25,7 @@
 * Removed Ukranian localization.
 * xFunc UI moved to .NET Core 3.1.
 * `CLSCompliant` is removed.
+* `GetHashCode` implementations are removed.
 
 ## xFunc 3.7.0
 
