@@ -15,7 +15,7 @@
 * `OperationTokne` -> `OperatorToken`.
 * `OperatorToken`, `SymbolToken` and `KeywordToken` are singletons.
 * `Functions`, `Symbols`, `Operators` enums are removed.
-* `UserFunctionToken` are removed.
+* `UserFunctionToken` is removed.
 * Several operator tokens are moved to keywords.
 * The expression factory is removed (moved to parser as internal part).
 * Changed validation in expression constructors (no nulls, no empty arrays, strict parameter count).
