@@ -26,6 +26,7 @@
 * xFunc UI moved to .NET Core 3.1.
 * `CLSCompliant` is removed.
 * `GetHashCode` implementations are removed.
+* `MathExtensions`, `ComplexExtensions`, `MatrixExtensions` are removed from public API.
 
 ## xFunc 3.7.0
 
