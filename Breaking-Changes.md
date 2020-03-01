@@ -27,6 +27,8 @@
 * `CLSCompliant` is removed.
 * `GetHashCode` implementations are removed.
 * `MathExtensions`, `ComplexExtensions`, `MatrixExtensions` are removed from public API.
+* `Inc`, `Dec` do not inherit `UnaryExpression`. The `Argument` propery is renamed to `Variable` (type `Variable`).
+* `AddAssign`, `SubAssign`, `MulAssign`, `DivAssign` do not inherit `BinaryExpression`. The `Left` propery is renamed to `Variable` (type `Variable`).
 
 ## xFunc 3.7.0
 
