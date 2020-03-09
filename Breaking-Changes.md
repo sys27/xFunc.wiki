@@ -29,6 +29,13 @@
 * `MathExtensions`, `ComplexExtensions`, `MatrixExtensions` are removed from public API.
 * `Inc`, `Dec` do not inherit `UnaryExpression`. The `Argument` propery is renamed to `Variable` (type `Variable`).
 * `AddAssign`, `SubAssign`, `MulAssign`, `DivAssign` do not inherit `BinaryExpression`. The `Left` propery is renamed to `Variable` (type `Variable`).
+* `UnaryExpression.Argument`, `BinaryExpression.Left/Right` are no longer virtual.
+* `DifferentParametersExpression.Arguments`, `Matrix.Vectors` return `IEnumerable<IExpression>` instead of array and it is only getter now.
+* `Matrix`, `Vector`, `DifferentParametersExpression` do not allow `null` arguments.
+* `Matrix`, `UserFunction` do not inherit `DifferentParametersExpression`.
+* `Matrix.CreateIdentity`, `Matrix.this[int row, int col]` are removed.
+* `Matrix.ParametersCount` -> `Rows`.
+* `Matrix.SizeOfVectors` -> `Columns`.
 
 ## xFunc 3.7.0
 
