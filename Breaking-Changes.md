@@ -36,6 +36,8 @@
 * `Matrix.CreateIdentity`, `Matrix.this[int row, int col]` are removed.
 * `Matrix.ParametersCount` -> `Rows`.
 * `Matrix.SizeOfVectors` -> `Columns`.
+* `And`/`Or` (from `xFunc.Maths.Expressions.Programming` namespace) -> `ConditionalAnd`/`ConditionalOr`.
+* Logical/Bitwise operators do not support floating point numbers (throw `ArgumentException` exception).
 
 ## xFunc 3.7.0
 
