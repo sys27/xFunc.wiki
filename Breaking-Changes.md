@@ -38,6 +38,7 @@
 * `Matrix.SizeOfVectors` -> `Columns`.
 * `And`/`Or` (from `xFunc.Maths.Expressions.Programming` namespace) -> `ConditionalAnd`/`ConditionalOr`.
 * Logical/Bitwise operators do not support floating point numbers (throw `ArgumentException` exception).
+* The static variable 'x' is removed.
 
 ## xFunc 3.7.0
 
