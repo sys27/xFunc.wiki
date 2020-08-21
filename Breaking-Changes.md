@@ -39,7 +39,7 @@
 * `And`/`Or` (from `xFunc.Maths.Expressions.Programming` namespace) -> `ConditionalAnd`/`ConditionalOr`.
 * Logical/Bitwise operators do not support floating point numbers (throw `ArgumentException` exception).
 * The static variable 'x' is removed.
-* The `Parent` property is removed from `IExpression`.
+* The `Parent` property is removed from `IExpression` (see [#275](https://github.com/sys27/xFunc/issues/275)).
 
 ## xFunc 3.7.0
 
