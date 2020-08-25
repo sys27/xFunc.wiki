@@ -41,6 +41,7 @@
 * The static variable 'x' is removed.
 * The `Parent` property is removed from `IExpression` (see [#275](https://github.com/sys27/xFunc/issues/275)).
 * `Variable` and `Parameters` properties are moved from `Differentiator` to `DifferentiatorContext` (see [#277](https://github.com/sys27/xFunc/pull/277)).
+* The constructor of `Bool` is private, use static fields `True`/`False`.
 
 ## xFunc 3.7.0
 
