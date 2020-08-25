@@ -53,6 +53,7 @@
 * The value of `Parameter` (Constant or ReadOnly) cannot be changed (see [#222](https://github.com/sys27/xFunc/issues/222)).
 * Max/MinParameters are removed (see [#223](https://github.com/sys27/xFunc/issues/223)).
 * `FunctionToken.CountOfParams` -> `FunctionToken.CountOfParameters`
+* `Variable` and `Parameters` properties are moved from `Differentiator` to `DifferentiatorContext` (see [#277](https://github.com/sys27/xFunc/pull/277)).
 
 ## xFunc 3.6.0
 
