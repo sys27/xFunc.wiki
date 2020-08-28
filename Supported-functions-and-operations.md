@@ -11,6 +11,7 @@ x / y | [Div.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressi
 exp(x) | [Exp.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Exp.cs) | e
 x! | [Fact.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Fact.cs) | fact(x)
 floor(x) | [Floor.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Floor.cs)
+frac(x) | [Frac.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Frac.cs) |
 gcd(x, y) | [GCD.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/GCD.cs) | gcf(x, y); hcf(x, y) | Also you can use more than 2 parameters. Example: gcd(4, 8, 16)
 lb(x) | [Lb.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Lb.cs) | log2(x)
 lcm(x, y) | [LCM.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/LCM.cs) | scm(x, y) | Also you can use more than 2 parameters. Example: lcm(4, 8, 16)
@@ -24,6 +25,7 @@ root(x) | [Root.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expre
 round(x, y) | [Round.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Round.cs) | | y - is optional
 simplify(exp) | [Simplify.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Simplify.cs)
 sqrt(x) | [Sqrt.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sqrt.cs)
+trunc(x) | [Trunc.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trunc.cs) | truncate(x)
 x - y | [Sub.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sub.cs)
 -x | [UnaryMinus.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/UnaryMinus.cs)
 undef(name) | [Undefine.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Undefine.cs)
