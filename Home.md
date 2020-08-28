@@ -61,7 +61,7 @@ var processor = new Processor();
 processor.Simplify("arcsin(sin(x))"); // will return simplified expression = "x"
 ```
 
-_Detailed [simplification rules](TODO:)_
+_Detailed [simplification rules](https://github.com/sys27/xFunc/wiki/Simplification-rules)_
 
 **Differentiate:**
 
