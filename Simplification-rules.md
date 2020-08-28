@@ -32,9 +32,84 @@ Note: _italic_ result is precalculated.
 
 ## [Subtraction](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sub.cs)
 
+Example | Result
+--- | ---
+0 - x | -x
+x - 0 | x
+const - const | _diff_
+x - x | 0
+x - (-y) | x + y
+(_const_ + x) - _const_ | x + _diff_
+(x + _const_) - _const_ | x + _diff_
+_const_ - (_const_ + x) | _diff_ - x
+_const_ - (x + _const_) | _diff_ - x
+(_const_ - x) - _const_ | _diff_ - x
+(x - _const_) - _const_ | x - _sum_
+_const_ - (_const_ - x) | _diff_ - x
+_const_ - (x - _const_) | _sum_ - x
+x - xb | _(1 - b)_ * x
+x - bx | _(1 - b)_ * x
+ax - x | _(a - 1)_ * x
+xa - x | _(a - 1)_ * x
+ax - bx | _(a - b)_ * x
+ax - xb | _(a - b)_ * x
+xa - bx | _(a - b)_ * x
+xa - xb | _(a - b)_ * x
+
+Note: _italic_ result is precalculated.
+
 ## [Multiplication](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Mul.cs)
 
+Example | Result
+--- | ---
+0 * x | 0
+x * 0 | 0
+1 * x | x
+x * 1 | x
+-1 * x | -x
+x * -1 | -x
+_const_ * _const_ | result of mul
+x * -y | -(x * y)
+x * x | 2x
+_const_ * (_const_ * x) | _product_ * x
+_const_ * (x * _const_) | _product_ * x
+(_const_ * x) * _const_ | _product_ * x
+(x * _const_) * _const_ | _product_ * x
+_const_ * (_const_ / x) | _product_ / x
+_const_ * (x / _const_) | _factor_ * x
+(_const_ / x) * _const_ | _product_ / x
+(x / _const_) * _const_ | _factor_ * x
+x * xb | b * x ^ 2
+x * bx | b * x ^ 2
+ax * x | a * x ^ 2
+xa * x | a * x ^ 2
+ax + bx | _(a * b)_ * x ^ 2
+ax + xb | _(a * b)_ * x ^ 2
+xa + bx | _(a * b)_ * x ^ 2
+xa + xb | _(a * b)_ * x ^ 2
+
+Note: _italic_ result is precalculated.
+
 ## [Division](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Div.cs)
+
+Example | Result
+--- | ---
+0 / 0 | NaN
+0 / x | 0
+x / 0 | DivideByZeroException
+x / 1 | x
+const / const | result of div
+x / x | 1
+(_const_ * x) / _const_ | x / _fraction_
+(x * _const_) / _const_ | x / _fraction_
+_const_ / (_const_ * x) | _fraction_ / x
+_const_ / (x * _const_) | _fraction_ / x
+(_const_ / x) / _const_ | _fraction_ / x
+(x / _const_) / _const_ | x / _mul_
+_const_ / (_const_ / x) | _mul_ / x
+_const_ / (x / _const_) | _mul_ / x
+
+Note: _italic_ result is precalculated.
 
 ## [Power](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Pow.cs)
 
