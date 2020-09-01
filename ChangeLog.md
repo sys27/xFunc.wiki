@@ -2,6 +2,7 @@
 
 ## xFunc v4.0.0-preview20200901.7
 
+* About 4 times faster and about 12 times lower memory usage.
 * Deterministic builds ([#295](https://github.com/sys27/xFunc/pull/272))
 * [#291](https://github.com/sys27/xFunc/issues/291) - Try Nullable reference types ([#293](https://github.com/sys27/xFunc/pull/272))
 * [#269](https://github.com/sys27/xFunc/issues/269) - Precalculate common angles for trigonometric functions ([#292](https://github.com/sys27/xFunc/pull/272))
@@ -32,5 +33,4 @@
 * [#235](https://github.com/sys27/xFunc/issues/235) - Expressions are parsed incorrectly  
 * [#236](https://github.com/sys27/xFunc/issues/236) - Rework parser (remove RPN)  
 * [#244](https://github.com/sys27/xFunc/issues/244) - The ^ operator should be right-associative  
-
-About 4 times faster and 6 times lower memory usage.
+* About 4 times faster and 6 times lower memory usage.
