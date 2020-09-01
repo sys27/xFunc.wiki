@@ -1,4 +1,4 @@
-### ChangeLog
+# ChangeLog
 
 ## xFunc 4.0.0-preview20200223.2
 
