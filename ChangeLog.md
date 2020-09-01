@@ -1,9 +1,36 @@
 # ChangeLog
 
+## xFunc v4.0.0-preview20200901.7
+
+* Deterministic builds ([#295](https://github.com/sys27/xFunc/pull/272))
+* [#291](https://github.com/sys27/xFunc/issues/291) - Try Nullable reference types ([#293](https://github.com/sys27/xFunc/pull/272))
+* [#269](https://github.com/sys27/xFunc/issues/269) - Precalculate common angles for trigonometric functions ([#292](https://github.com/sys27/xFunc/pull/272))
+* [#289](https://github.com/sys27/xFunc/issues/289) - Implement 'Sign', '==', '!=', '<', '>', '<=', '>=' for Angle Numbers ([#290](https://github.com/sys27/xFunc/pull/272))
+* [#286](https://github.com/sys27/xFunc/issues/286) - '2 ^ -2' does not work ([#287](https://github.com/sys27/xFunc/pull/272))
+* [#284](https://github.com/sys27/xFunc/issues/284) - Implicit mul and exponentiation cannot be parsed ([#285](https://github.com/sys27/xFunc/pull/272))
+* Update shared number consts ([#283](https://github.com/sys27/xFunc/pull/272))
+* [#279](https://github.com/sys27/xFunc/issues/279) - Add Trunc and Frac functions ([#280](https://github.com/sys27/xFunc/pull/272))
+* [#268](https://github.com/sys27/xFunc/issues/268) - Introduce units (deg, rad, etc) ([#278](https://github.com/sys27/xFunc/pull/272))
+* Add context to analyzer. ([#277](https://github.com/sys27/xFunc/pull/272))
+* [#275](https://github.com/sys27/xFunc/issues/275) - Remove parent property ([#276](https://github.com/sys27/xFunc/pull/272))
+
+## xFunc v4.0.0-preview20200817.3
+
+* [#119](https://github.com/sys27/xFunc/issues/119) - Add support of ternary operator ([#272](https://github.com/sys27/xFunc/pull/272))
+* [#228](https://github.com/sys27/xFunc/issues/228), [#236](https://github.com/sys27/xFunc/issues/236) - Buffered Enumerator ([#271](https://github.com/sys27/xFunc/pull/271))
+* [#262](https://github.com/sys27/xFunc/issues/262) - Add 'Log' simplification rules ([#263](https://github.com/sys27/xFunc/pull/263))
+* [#260](https://github.com/sys27/xFunc/issues/260) - UI is crashed for 'sqrt(x)' graphs ([#261](https://github.com/sys27/xFunc/pull/261))
+* SourceLink ([#258](https://github.com/sys27/xFunc/pull/258))
+* [#256](https://github.com/sys27/xFunc/issues/256) - Differentiator Performance ([#257](https://github.com/sys27/xFunc/pull/257))
+* Use strict types (Variable instead of IExpression) in Inc, Dec, AddAsssign, SubAssign, DivAssign, MulAssing ([#252](https://github.com/sys27/xFunc/pull/252))
+* [#248](https://github.com/sys27/xFunc/issues/248) - xFunc Dotnet Tool ([#251](https://github.com/sys27/xFunc/pull/251))
+* Add FxCop ([#249](https://github.com/sys27/xFunc/pull/249))
+* Add StyleCop ([#247](https://github.com/sys27/xFunc/pull/247))
+
 ## xFunc 4.0.0-preview20200223.2
 
-[#235](https://github.com/sys27/xFunc/issues/235) - Expressions are parsed incorrectly  
-[#236](https://github.com/sys27/xFunc/issues/236) - Rework parser (remove RPN)  
-[#244](https://github.com/sys27/xFunc/issues/244) - The ^ operator should be right-associative  
+* [#235](https://github.com/sys27/xFunc/issues/235) - Expressions are parsed incorrectly  
+* [#236](https://github.com/sys27/xFunc/issues/236) - Rework parser (remove RPN)  
+* [#244](https://github.com/sys27/xFunc/issues/244) - The ^ operator should be right-associative  
 
 About 4 times faster and 6 times lower memory usage.
