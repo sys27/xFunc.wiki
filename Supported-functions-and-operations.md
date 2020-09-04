@@ -146,6 +146,10 @@ if(cond, than, else) | [If.cs](https://github.com/sys27/xFunc/tree/master/xFunc.
 &#124;&#124; | [Or.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/Or.cs)
 -= | [SubAssign.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/SubAssign.cs)
 while(body, cond) | [While.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/While.cs)
+x << y | [LeftShift.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/LeftShift.cs)
+x >> y | [RightShift.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/RightShift.cs)
+x <<= y | [LeftShiftAssign.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/LeftShiftAssign.cs)
+x >>= y | [RightShiftAssign.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/RightShiftAssign.cs)
 
 ### Constants
 
