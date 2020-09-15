@@ -18,28 +18,6 @@ LaunchCount=1  WarmupCount=10
 * 1 μs = 1 Microsecond (0.000001 sec)
 * 1 ns = 1 Nanosecond  (0.000000001 sec)
 
-## Lexer
-
-Version |        Method |            Mean |     Error |    StdDev |   Gen 0 | Gen 1 | Gen 2 |  Allocated |
--------:|-------------- |----------------:|----------:|----------:|--------:|------:|------:|-----------:|
-  3.7.1 |     TestLexer |      172.721 μs | 7.2224 μs | 6.7558 μs | 15.8691 |     - |     - |    50162 B |
-  4.0.0 |     TestLexer | **16,635.4 ns** | 173.12 ns | 161.94 ns | 0.4883  |     - |     - | **1600 B** |
-  3.7.1 | TestBinNumber |        1.928 μs | 0.0412 μs | 0.0386 μs | 0.1488  |     - |     - |      472 B |
-  4.0.0 | TestBinNumber |    **142.3 ns** |   1.99 ns |   1.56 ns | 0.0305  |     - |     - |   **96 B** |
-  3.7.1 | TestOctNumber |       13.475 μs | 0.3013 μs | 0.2818 μs | 0.1221  |     - |     - |      416 B |
-  4.0.0 | TestOctNumber |    **141.6 ns** |   1.97 ns |   1.84 ns | 0.0305  |     - |     - |   **96 B** |
-  3.7.1 | TestHexNumber |        1.764 μs | 0.0354 μs | 0.0331 μs | 0.1316  |     - |     - |      416 B |
-  4.0.0 | TestHexNumber |    **152.4 ns** |   2.80 ns |   2.61 ns | 0.0305  |     - |     - |   **96 B** |
-  3.7.1 |    TestNumber |       23.439 μs | 0.7056 μs | 0.6601 μs | 0.1221  |     - |     - |      424 B |
-  4.0.0 |    TestNumber |    **672.6 ns** |  21.68 ns |  20.28 ns | 0.0305  |     - |     - |   **96 B** |
-
-## Parser
-
-Version | Method |         Mean |    Error |   StdDev |  Gen 0 | Gen 1 | Gen 2 |   Allocated |
--------:|------- |-------------:|---------:|---------:|-------:|------:|------:|------------:|
-  3.7.1 |  Parse | **17.54 μs** | 0.388 μs | 0.363 μs | 4.3335 |     - |     - |    13.36 KB |
-  4.0.0 |  Parse |     29.21 μs | 0.267 μs | 0.249 μs | 1.2207 |     - |     - | **3.81 KB** |
-
 ## Processor
 
 Version | Method |         Mean |    Error |   StdDev |   Gen 0 | Gen 1 | Gen 2 |    Allocated |
