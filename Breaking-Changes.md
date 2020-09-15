@@ -1,12 +1,14 @@
 ## xFunc 4.0.0
 
-* The grammar is changed: 
-  * it is no longer "validated" by lexer/post processing, now it is a part of parsing process.
-  * `:=`, `+=`, `-=`, `*-`, `/=`, `def`, `undef` operators are statements now (so, they cannot be used as a parameter of any expression, execpt: 'for', 'while', 'if' or standalone usage).
-  * `for`, `while`, `if` functions are statements now.
-  * the `^` operator is right-associative (see [#244](https://github.com/sys27/xFunc/issues/244)).
-  * `vector`/`matrix` prefix is no longer required to create a vector/matrix, like: `{1, 2}`.
-  * functions should use parentheses (`(`, `)`), `{`, `}` is no longer supported.
+#### The grammar is changed: 
+* it is no longer "validated" by lexer/post processing, now it is a part of parsing process.
+* `:=`, `+=`, `-=`, `*-`, `/=`, `def`, `undef` operators are statements now (so, they cannot be used as a parameter of any expression, execpt: 'for', 'while', 'if' or standalone usage).
+* `for`, `while`, `if` functions are statements now.
+* the `^` operator is right-associative (see [#244](https://github.com/sys27/xFunc/issues/244)).
+* `vector`/`matrix` prefix is no longer required to create a vector/matrix, like: `{1, 2}`.
+* functions should use parentheses (`(`, `)`), `{`, `}` is no longer supported.
+
+#### Lexer:
 * The lexer post processing is removed.
 * The lexer factories are removed.
 * `BooleanToken` is replaced by `KeywordToken`.
@@ -17,16 +19,13 @@
 * `Functions`, `Symbols`, `Operators` enums are removed.
 * `UserFunctionToken` is removed.
 * Several operator tokens are moved to keywords.
-* The expression factory is removed (moved to parser as internal part).
+* Lexer and Tokens are removed from public API (see [#311](https://github.com/sys27/xFunc/issues/311), [#312](https://github.com/sys27/xFunc/issues/312)).
+* All Tokens are represented by single struct (see [#311](https://github.com/sys27/xFunc/issues/311)).
+
+#### Expressions:
 * Changed validation in expression constructors (no nulls, no empty arrays, strict parameter count).
 * `IFunctionExpression` is removed.
 * Changer order of parameters in `Log` constructor.
-* Removed support for `.NET Framework`. `xFunc.Maths`/`xFunc.UnitConverters` is [.NET Standard 2.1](https://docs.microsoft.com/en-us/dotnet/standard/net-standard).
-* Removed Ukranian localization.
-* xFunc UI moved to .NET Core 3.1.
-* `CLSCompliant` is removed.
-* `GetHashCode` implementations are removed.
-* `MathExtensions`, `ComplexExtensions`, `MatrixExtensions` are removed from public API.
 * `Inc`, `Dec` do not inherit `UnaryExpression`. The `Argument` propery is renamed to `Variable` (type `Variable`).
 * `AddAssign`, `SubAssign`, `MulAssign`, `DivAssign` do not inherit `BinaryExpression`. The `Left` propery is renamed to `Variable` (type `Variable`).
 * `UnaryExpression.Argument`, `BinaryExpression.Left/Right` are no longer virtual.
@@ -38,16 +37,22 @@
 * `Matrix.SizeOfVectors` -> `Columns`.
 * `And`/`Or` (from `xFunc.Maths.Expressions.Programming` namespace) -> `ConditionalAnd`/`ConditionalOr`.
 * Logical/Bitwise operators do not support floating point numbers (throw `ArgumentException` exception).
-* The static variable 'x' is removed.
 * The `Parent` property is removed from `IExpression` (see [#275](https://github.com/sys27/xFunc/issues/275)).
+* Inverse trigonometric/hyperbolic expression return radians, use conversion functions (`todegree`, etc) to get other units (see [#268](https://github.com/sys27/xFunc/issues/268)).
+
+#### Other:
+* The expression factory is removed (moved to parser as internal part).
+* Removed support for `.NET Framework`. `xFunc.Maths`/`xFunc.UnitConverters` is [.NET Standard 2.1](https://docs.microsoft.com/en-us/dotnet/standard/net-standard).
+* Removed Ukranian localization.
+* xFunc UI moved to .NET Core 3.1.
+* `CLSCompliant` is removed.
+* `GetHashCode` implementations are removed.
+* `MathExtensions`, `ComplexExtensions`, `MatrixExtensions` are removed from public API.
 * `Variable` and `Parameters` properties are moved from `Differentiator` to `DifferentiatorContext` (see [#277](https://github.com/sys27/xFunc/pull/277)).
 * The constructor of `Bool` is private, use static fields `True`/`False`.
 * `AngleMeasurement` moved to `Expression.Angles` namespace (see [#268](https://github.com/sys27/xFunc/issues/268)).
 * The `AngleMeasurement` property is removed from `ExpressionParameters`, this feature is replaced by number units, which you can specify alongside a number, like `90 degree` (see [#268](https://github.com/sys27/xFunc/issues/268)).
-* Inverse trigonometric/hyperbolic expression return radians, use conversion functions (`todegree`, etc) to get other units (see [#268](https://github.com/sys27/xFunc/issues/268)).
 * `NumeralSystem.Hexidecimal` -> `NumeralSystem.Hexadecimal`.
-* Lexer and Tokens are removed from public API (see [#311](https://github.com/sys27/xFunc/issues/311), [#312](https://github.com/sys27/xFunc/issues/312)).
-* Tokens are structs (see [#311](https://github.com/sys27/xFunc/issues/311)).
 
 ## xFunc 3.7.0
 
