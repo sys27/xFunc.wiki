@@ -1,5 +1,11 @@
 # ChangeLog
 
+## xFunc v4.0.0-preview20200915.4
+
+* [#303](https://github.com/sys27/xFunc/issues/303) - Introduce bitwise shift operators ([#305](https://github.com/sys27/xFunc/issues/305))
+* [#311](https://github.com/sys27/xFunc/issues/311) - Use structs for Tokens ([#319](https://github.com/sys27/xFunc/issues/319))
+* [#312](https://github.com/sys27/xFunc/issues/312) - Remove Lexer from public API ([#317](https://github.com/sys27/xFunc/issues/317))
+
 ## xFunc v4.0.0-preview20200901.7
 
 * About 4 times faster and about 12 times lower memory usage.
