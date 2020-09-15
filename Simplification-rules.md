@@ -220,3 +220,10 @@ togradian(angle number) | x gradian
 Example | Result
 --- | ---
 tonumber(angle number) | x
+
+## [Abs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Abs.cs)
+
+Example | Result
+--- | ---
+-x | x
+abs(abs(x)) | abs(x)
