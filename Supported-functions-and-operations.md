@@ -30,6 +30,9 @@ x - y | [Sub.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressi
 -x | [UnaryMinus.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/UnaryMinus.cs)
 undef(name) | [Undefine.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Undefine.cs)
 sign(x) | [Sign.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sign.cs)
+tobin(x) | [ToBin.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ToBin.cs)
+tooct(x) | [ToOct.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ToOct.cs)
+tohex(x) | [ToHex.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ToHex.cs)
 
 ### Angle
 
