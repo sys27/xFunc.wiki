@@ -1,5 +1,11 @@
 # ChangeLog
 
+## xFunc dev
+
+* [#327](https://github.com/sys27/xFunc/issues/327) - Provide configurable fallback scenario for Analyzers ([#328](https://github.com/sys27/xFunc/issues/328))
+* [#302](https://github.com/sys27/xFunc/issues/302) - Add 'tohex', 'tooct', 'tobin' functions ([#326](https://github.com/sys27/xFunc/issues/326))
+* [#324](https://github.com/sys27/xFunc/issues/324) - Dictionary as parameters storage ([#325](https://github.com/sys27/xFunc/issues/325))
+
 ## xFunc v4.0.0-preview20200915.4
 
 * About 6.8 times faster and about 14.5 times lower memory usage for parsing.
