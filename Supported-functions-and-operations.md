@@ -90,6 +90,7 @@ im(x) | [Im.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressio
 phase(x) | [Phase.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ComplexNumbers/Phase.cs) 
 re(x) | [Re.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ComplexNumbers/Re.cs) | real(x)
 reciprocal(x) | [Reciprocal.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ComplexNumbers/Reciprocal.cs)
+tocomplex(x) | [ToComplex.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ComplexNumbers/ToComplex.cs)
 
 ### Matrix
 
