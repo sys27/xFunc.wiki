@@ -2,6 +2,9 @@
 
 ## xFunc dev
 
+* [#338](https://github.com/sys27/xFunc/issues/338) - Simplify AngleValue same as Number ([#342](https://github.com/sys27/xFunc/issues/342))
+* [#331](https://github.com/sys27/xFunc/issues/331) - Immutable expressions ([#337](https://github.com/sys27/xFunc/issues/337))
+* [#332](https://github.com/sys27/xFunc/issues/332) - Create function to convert Number to ComplexNumber ([#335](https://github.com/sys27/xFunc/issues/335))
 * [#327](https://github.com/sys27/xFunc/issues/327) - Provide configurable fallback scenario for Analyzers ([#328](https://github.com/sys27/xFunc/issues/328))
 * [#302](https://github.com/sys27/xFunc/issues/302) - Add 'tohex', 'tooct', 'tobin' functions ([#326](https://github.com/sys27/xFunc/issues/326))
 * [#324](https://github.com/sys27/xFunc/issues/324) - Dictionary as parameters storage ([#325](https://github.com/sys27/xFunc/issues/325))
