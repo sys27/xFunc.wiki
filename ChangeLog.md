@@ -1,6 +1,6 @@
 # ChangeLog
 
-## xFunc dev
+## xFunc v4.0.0-preview20200926.5
 
 * [#338](https://github.com/sys27/xFunc/issues/338) - Simplify AngleValue same as Number ([#342](https://github.com/sys27/xFunc/issues/342))
 * [#331](https://github.com/sys27/xFunc/issues/331) - Immutable expressions ([#337](https://github.com/sys27/xFunc/issues/337))
