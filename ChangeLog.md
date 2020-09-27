@@ -3,6 +3,7 @@
 ## xFunc dev
 
 * [#343](https://github.com/sys27/xFunc/issues/343) - Precedence of operators ([#344](https://github.com/sys27/xFunc/pull/344))
+* [#345](https://github.com/sys27/xFunc/issues/345) - Use InheritDoc ([#346](https://github.com/sys27/xFunc/pull/346))
 
 ## xFunc v4.0.0-preview20200926.5
 
