@@ -1,6 +1,6 @@
 # ChangeLog
 
-## xFunc
+## xFunc dev
 
 * [#343](https://github.com/sys27/xFunc/issues/343) - Precedence of operators ([#344](https://github.com/sys27/xFunc/pull/344))
 
