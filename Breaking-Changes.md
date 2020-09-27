@@ -24,6 +24,7 @@
 
 #### Expressions:
 * Expressions are **immutable** ([#331](https://github.com/sys27/xFunc/issues/331)). 
+* Precedence of operators are changed ([#343](https://github.com/sys27/xFunc/issues/343)).
 * Changed validation in expression constructors (no nulls, no empty arrays, strict parameter count).
 * `IFunctionExpression` is removed.
 * Changer order of parameters in `Log` constructor.
