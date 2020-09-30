@@ -58,10 +58,10 @@ Version |       Method |           Mean |     Error |    StdDev |  Gen 0 | Gen 1
 
 ## Lexer/Parser Creation
 
-Version |     Method |          Mean |     Error |    StdDev |   Gen 0 |   Gen 1 | Gen 2 | Allocated |
--------:|----------- |--------------:|----------:|----------:|--------:|--------:|------:|----------:|
-  3.7.2 | ParserCtor |      1.270 μs | 0.0216 μs | 0.0191 μs |  0.7954 |       - |     - |   2.44 KB |
-  4.0.0 | ParserCtor | **14.047 ns** | 0.2922 ns | 0.2440 ns |  0.0255 |       - |     - |  **80 B** |
+Version |     Method |         Mean |     Error |    StdDev |   Gen 0 |   Gen 1 | Gen 2 | Allocated |
+-------:|----------- |-------------:|----------:|----------:|--------:|--------:|------:|----------:|
+  3.7.2 | ParserCtor |     297.5 us | 0.0216 μs | 0.0191 μs |  0.7954 |       - |     - | 220.34 KB |
+  4.0.0 | ParserCtor | **20.75 ns** | 0.2922 ns | 0.2440 ns |  0.0255 |       - |     - |  **80 B** |
 
 ## GCD/LCM functions
 
