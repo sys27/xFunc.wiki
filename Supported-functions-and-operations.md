@@ -84,7 +84,7 @@ arcsch(x) | [Arccsch.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/
 
 Function (Operation) | Class | Alternative input
 --- | --- | ---
-a + bi | [ComplexNumber.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/ComplexNumbers/ComplexNumber.cs) | a + b°
+a + bi | [ComplexNumber.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/ComplexNumbers/ComplexNumber.cs) | ∠a + b°
 conjugate(x) | [Conjugate.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ComplexNumbers/Conjugate.cs)
 im(x) | [Im.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ComplexNumbers/Im.cs) | imaginary(x)
 phase(x) | [Phase.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ComplexNumbers/Phase.cs) 
