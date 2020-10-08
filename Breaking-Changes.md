@@ -56,6 +56,7 @@
 * The `AngleMeasurement` property is removed from `ExpressionParameters`, this feature is replaced by number units, which you can specify alongside a number, like `90 degree` (see [#268](https://github.com/sys27/xFunc/issues/268)).
 * `NumeralSystem.Hexidecimal` -> `NumeralSystem.Hexadecimal`.
 * `NumeralSystem` is removed (see [#302](https://github.com/sys27/xFunc/issues/302)).
+* It is not allowed to assign an `object` to `Parameter` (it is removed from public API).
 
 ## xFunc 3.7.0
 
