@@ -2,8 +2,12 @@
 
 ## xFunc dev
 
+* [#304](https://github.com/sys27/xFunc/issues/304) - Parse assignment operators / 'if' function as expression instead of statement
+* [#306](https://github.com/sys27/xFunc/issues/306) - Create wrapper struct for double ([#360](https://github.com/sys27/xFunc/pull/360))
 * [#343](https://github.com/sys27/xFunc/issues/343) - Precedence of operators ([#344](https://github.com/sys27/xFunc/pull/344))
 * [#345](https://github.com/sys27/xFunc/issues/345) - Use InheritDoc ([#346](https://github.com/sys27/xFunc/pull/346))
+* [#357](https://github.com/sys27/xFunc/issues/357) - Pad bin/hex numbers ([#358](https://github.com/sys27/xFunc/pull/358))
+* [#362](https://github.com/sys27/xFunc/issues/362) - Differentiation of x^x returns wrong expression ([#363](https://github.com/sys27/xFunc/pull/363))
 * [#345](https://github.com/sys27/xFunc/issues/368) - Limit types that can be used as Parameter ([#369](https://github.com/sys27/xFunc/pull/369))
 
 ## xFunc v4.0.0-preview20200926.5
