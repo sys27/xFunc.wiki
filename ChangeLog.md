@@ -1,6 +1,6 @@
 # ChangeLog
 
-## xFunc dev
+## xFunc v4.0.0-preview.16
 
 * [#304](https://github.com/sys27/xFunc/issues/304) - Parse assignment operators / 'if' function as expression instead of statement
 * [#306](https://github.com/sys27/xFunc/issues/306) - Create wrapper struct for double ([#360](https://github.com/sys27/xFunc/pull/360))
