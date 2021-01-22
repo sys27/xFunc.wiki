@@ -11,11 +11,6 @@
 #### Lexer:
 * The lexer post processing is removed.
 * The lexer factories are removed.
-* `BooleanToken` is replaced by `KeywordToken`.
-* `ComplexNumberToken` is removed (it is a part of parser now).
-* `FunctionToken`, `VariableToken` are replaced by `IdToken`.
-* `OperationTokne` -> `OperatorToken`.
-* `OperatorToken`, `SymbolToken` and `KeywordToken` are singletons.
 * `Functions`, `Symbols`, `Operators` enums are removed.
 * `UserFunctionToken` is removed.
 * Several operator tokens are moved to keywords.
@@ -28,8 +23,8 @@
 * Changed validation in expression constructors (no nulls, no empty arrays, strict parameter count).
 * `IFunctionExpression` is removed.
 * Changer order of parameters in `Log` constructor.
-* `Inc`, `Dec` do not inherit `UnaryExpression`. The `Argument` propery is renamed to `Variable` (type `Variable`).
-* `AddAssign`, `SubAssign`, `MulAssign`, `DivAssign` do not inherit `BinaryExpression`. The `Left` propery is renamed to `Variable` (type `Variable`).
+* `Inc`, `Dec` do not inherit `UnaryExpression`. The `Argument` property is renamed to `Variable` (type `Variable`).
+* `AddAssign`, `SubAssign`, `MulAssign`, `DivAssign` do not inherit `BinaryExpression`. The `Left` property is renamed to `Variable` (type `Variable`).
 * `UnaryExpression.Argument`, `BinaryExpression.Left/Right` are no longer virtual.
 * `DifferentParametersExpression.Arguments`, `Matrix.Vectors` return `IEnumerable<IExpression>` instead of array and it is only getter now.
 * `Matrix`, `Vector`, `DifferentParametersExpression` do not allow `null` arguments.
