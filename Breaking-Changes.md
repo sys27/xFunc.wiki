@@ -2,7 +2,7 @@
 
 #### The grammar is changed: 
 * it is no longer "validated" by lexer/post processing, now it is a part of parsing process.
-* `:=`, `+=`, `-=`, `*-`, `/=`, `def`, `undef` operators are statements now (so, they cannot be used as a parameter of any expression, execpt: 'for', 'while', 'if' or standalone usage).
+* `:=`, `def`, `undef` operators are statements now (so, they cannot be used as a parameter of any expression, execpt: 'for', 'while', 'if' or standalone usage).
 * `for`, `while`, `if` functions are statements now.
 * the `^` operator is right-associative (see [#244](https://github.com/sys27/xFunc/issues/244)).
 * `vector`/`matrix` prefix is no longer required to create a vector/matrix, like: `{1, 2}`.
