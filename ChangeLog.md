@@ -1,6 +1,6 @@
 # ChangeLog
 
-## xFunc v4.0.0-preview.16
+## xFunc v4.0.0
 
 * [#304](https://github.com/sys27/xFunc/issues/304) - Parse assignment operators / 'if' function as expression instead of statement
 * [#306](https://github.com/sys27/xFunc/issues/306) - Create wrapper struct for double ([#360](https://github.com/sys27/xFunc/pull/360))
@@ -9,26 +9,16 @@
 * [#357](https://github.com/sys27/xFunc/issues/357) - Pad bin/hex numbers ([#358](https://github.com/sys27/xFunc/pull/358))
 * [#362](https://github.com/sys27/xFunc/issues/362) - Differentiation of x^x returns wrong expression ([#363](https://github.com/sys27/xFunc/pull/363))
 * [#345](https://github.com/sys27/xFunc/issues/368) - Limit types that can be used as Parameter ([#369](https://github.com/sys27/xFunc/pull/369))
-
-## xFunc v4.0.0-preview20200926.5
-
 * [#338](https://github.com/sys27/xFunc/issues/338) - Simplify AngleValue same as Number ([#342](https://github.com/sys27/xFunc/issues/342))
 * [#331](https://github.com/sys27/xFunc/issues/331) - Immutable expressions ([#337](https://github.com/sys27/xFunc/issues/337))
 * [#332](https://github.com/sys27/xFunc/issues/332) - Create function to convert Number to ComplexNumber ([#335](https://github.com/sys27/xFunc/issues/335))
 * [#327](https://github.com/sys27/xFunc/issues/327) - Provide configurable fallback scenario for Analyzers ([#328](https://github.com/sys27/xFunc/issues/328))
 * [#302](https://github.com/sys27/xFunc/issues/302) - Add 'tohex', 'tooct', 'tobin' functions ([#326](https://github.com/sys27/xFunc/issues/326))
 * [#324](https://github.com/sys27/xFunc/issues/324) - Dictionary as parameters storage ([#325](https://github.com/sys27/xFunc/issues/325))
-
-## xFunc v4.0.0-preview20200915.4
-
 * About 6.8 times faster and about 14.5 times lower memory usage for parsing.
 * [#303](https://github.com/sys27/xFunc/issues/303) - Introduce bitwise shift operators ([#305](https://github.com/sys27/xFunc/issues/305))
 * [#311](https://github.com/sys27/xFunc/issues/311) - Use structs for Tokens ([#319](https://github.com/sys27/xFunc/issues/319))
 * [#312](https://github.com/sys27/xFunc/issues/312) - Remove Lexer from public API ([#317](https://github.com/sys27/xFunc/issues/317))
-
-## xFunc v4.0.0-preview20200901.7
-
-* About 4 times faster and about 12 times lower memory usage.
 * Deterministic builds ([#295](https://github.com/sys27/xFunc/pull/272))
 * [#291](https://github.com/sys27/xFunc/issues/291) - Try Nullable reference types ([#293](https://github.com/sys27/xFunc/pull/272))
 * [#269](https://github.com/sys27/xFunc/issues/269) - Precalculate common angles for trigonometric functions ([#292](https://github.com/sys27/xFunc/pull/272))
@@ -40,9 +30,6 @@
 * [#268](https://github.com/sys27/xFunc/issues/268) - Introduce units (deg, rad, etc) ([#278](https://github.com/sys27/xFunc/pull/272))
 * Add context to analyzer. ([#277](https://github.com/sys27/xFunc/pull/272))
 * [#275](https://github.com/sys27/xFunc/issues/275) - Remove parent property ([#276](https://github.com/sys27/xFunc/pull/272))
-
-## xFunc v4.0.0-preview20200817.3
-
 * [#119](https://github.com/sys27/xFunc/issues/119) - Add support of ternary operator ([#272](https://github.com/sys27/xFunc/pull/272))
 * [#228](https://github.com/sys27/xFunc/issues/228), [#236](https://github.com/sys27/xFunc/issues/236) - Buffered Enumerator ([#271](https://github.com/sys27/xFunc/pull/271))
 * [#262](https://github.com/sys27/xFunc/issues/262) - Add 'Log' simplification rules ([#263](https://github.com/sys27/xFunc/pull/263))
@@ -53,10 +40,6 @@
 * [#248](https://github.com/sys27/xFunc/issues/248) - xFunc Dotnet Tool ([#251](https://github.com/sys27/xFunc/pull/251))
 * Add FxCop ([#249](https://github.com/sys27/xFunc/pull/249))
 * Add StyleCop ([#247](https://github.com/sys27/xFunc/pull/247))
-
-## xFunc 4.0.0-preview20200223.2
-
 * [#235](https://github.com/sys27/xFunc/issues/235) - Expressions are parsed incorrectly  
 * [#236](https://github.com/sys27/xFunc/issues/236) - Rework parser (remove RPN)  
 * [#244](https://github.com/sys27/xFunc/issues/244) - The ^ operator should be right-associative  
-* About 4 times faster and 6 times lower memory usage.
