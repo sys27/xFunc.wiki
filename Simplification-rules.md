@@ -225,5 +225,5 @@ tonumber(angle number) | x
 
 Example | Result
 --- | ---
--x | x
+abs(-x) | x
 abs(abs(x)) | abs(x)
