@@ -1,5 +1,7 @@
 # ChangeLog
 
+## xFunc v4.1.0
+
 ## xFunc v4.0.0
 
 * About 6 times faster and about 11 times lower memory usage.
