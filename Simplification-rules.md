@@ -5,6 +5,9 @@ Simplification Rules
 
 Example | Result
 --- | ---
+2 + x | x + 2
+2 + (x + 2) | (x + 2) + 2
+x + ax | ax + x
 x + 0 | x
 0 + x | x
 x + y | result of sum
@@ -62,6 +65,9 @@ Note: _italic_ result is precalculated.
 
 Example | Result
 --- | ---
+xa | ax
+x * ax | ax * x
+2 * (2 * x) | (2 * x) * 2
 0 * x | 0
 x * 0 | 0
 1 * x | x
@@ -87,6 +93,9 @@ ax + bx | _(a * b)_ * x ^ 2
 ax + xb | _(a * b)_ * x ^ 2
 xa + bx | _(a * b)_ * x ^ 2
 xa + xb | _(a * b)_ * x ^ 2
+x * (1 / x) | 1
+(2 * x) * (1 / x) | 2
+(x * 2) * (1 / x) | 2
 
 Note: _italic_ result is precalculated.
 
