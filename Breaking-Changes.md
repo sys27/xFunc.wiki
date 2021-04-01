@@ -1,3 +1,7 @@
+## xFunc 4.1.0
+
+* `Analyzer<TResult, TContext>` is abstract now.
+
 ## xFunc 4.0.0
 
 #### The grammar is changed: 
