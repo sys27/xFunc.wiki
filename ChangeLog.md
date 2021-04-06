@@ -3,6 +3,7 @@
 ## xFunc v4.1.0
 
 * [#364](https://github.com/sys27/xFunc/issues/364) - [Simplifier] Add more simplification rules ([#406](https://github.com/sys27/xFunc/pull/406)), ([#407](https://github.com/sys27/xFunc/pull/407))
+* [#308](https://github.com/sys27/xFunc/issues/308) - Add Power Unit  ([#409](https://github.com/sys27/xFunc/pull/409))
 
 ## xFunc v4.0.0
 
