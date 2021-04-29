@@ -1,9 +1,12 @@
 # ChangeLog
 
-## xFunc v4.1.0
+## xFunc v4.1.0 (dev)
 
 * [#364](https://github.com/sys27/xFunc/issues/364) - [Simplifier] Add more simplification rules ([#406](https://github.com/sys27/xFunc/pull/406)), ([#407](https://github.com/sys27/xFunc/pull/407))
 * [#308](https://github.com/sys27/xFunc/issues/308) - Add Power Unit ([#409](https://github.com/sys27/xFunc/pull/409))
+
+## xFunc 4.0.1
+
 * [#417](https://github.com/sys27/xFunc/issues/417) - Complex Numbers are parsed incorrectly ([#418](https://github.com/sys27/xFunc/pull/418))
 * [#420](https://github.com/sys27/xFunc/issues/420) - Expression with trailing space ([#421](https://github.com/sys27/xFunc/pull/421))
 
