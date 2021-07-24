@@ -1,4 +1,4 @@
-## xFunc 4.1.0
+## xFunc 4.1.0 (dev)
 
 * `Analyzer<TResult, TContext>` is abstract now.
 
