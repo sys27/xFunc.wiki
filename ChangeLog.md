@@ -7,6 +7,7 @@
 * [#457](https://github.com/sys27/xFunc/issues/457) - Add support for string data type ([#458](https://github.com/sys27/xFunc/pull/458))
 * [#464](https://github.com/sys27/xFunc/issues/464) - Add string concatenation support ([#465](https://github.com/sys27/xFunc/pull/465))
 * [#308](https://github.com/sys27/xFunc/issues/308) - Add Convert function ([#459](https://github.com/sys27/xFunc/pull/459))
+* [#464](https://github.com/sys27/xFunc/issues/464) - Add string data-type support to parameters ([#466](https://github.com/sys27/xFunc/pull/466))
 
 ## xFunc v4.0.1
 
