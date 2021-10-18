@@ -33,6 +33,7 @@ sign(x) | [Sign.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expre
 tobin(x) | [ToBin.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ToBin.cs)
 tooct(x) | [ToOct.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ToOct.cs)
 tohex(x) | [ToHex.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ToHex.cs)
+convert(x, 'unit') | [Convert.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Units/Convert.cs)
 
 ### Angle
 
