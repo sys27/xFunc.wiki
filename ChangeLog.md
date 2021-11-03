@@ -2,6 +2,8 @@
 
 ## xFunc v4.1.0 (dev)
 
+* [#467](https://github.com/sys27/xFunc/issues/467) - Relicense from Apache to MIT ([#468](https://github.com/sys27/xFunc/pull/468))
+
 ## xFunc v4.1.0-preview.30
 
 * [#364](https://github.com/sys27/xFunc/issues/364) - [Simplifier] Add more simplification rules ([#406](https://github.com/sys27/xFunc/pull/406)), ([#407](https://github.com/sys27/xFunc/pull/407))
