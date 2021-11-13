@@ -3,6 +3,7 @@
 ## xFunc v4.1.0 (dev)
 
 * [#467](https://github.com/sys27/xFunc/issues/467) - Relicense from Apache to MIT ([#468](https://github.com/sys27/xFunc/pull/468))
+* [#474](https://github.com/sys27/xFunc/issues/474) - Upgrade to .NET 6 ([#478](https://github.com/sys27/xFunc/pull/478))
 
 ## xFunc v4.1.0-preview.30
 
