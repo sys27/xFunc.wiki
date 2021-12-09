@@ -2,6 +2,10 @@
 
 ## xFunc v4.1.0 (dev)
 
+* [#192](https://github.com/sys27/xFunc/issues/192) - Support for exponential form of a complex number. ([#488](https://github.com/sys27/xFunc/pull/488))
+
+## xFunc v4.1.0-preview.36
+
 * [#467](https://github.com/sys27/xFunc/issues/467) - Relicense from Apache to MIT ([#468](https://github.com/sys27/xFunc/pull/468))
 * [#474](https://github.com/sys27/xFunc/issues/474) - Upgrade to .NET 6 ([#478](https://github.com/sys27/xFunc/pull/478))
 * [#423](https://github.com/sys27/xFunc/issues/423) - Add README to NuGet package ([#423](https://github.com/sys27/xFunc/pull/423))
