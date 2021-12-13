@@ -3,7 +3,7 @@
 ## xFunc v4.1.0 (dev)
 
 * [#192](https://github.com/sys27/xFunc/issues/192) - Support for exponential form of a complex number. ([#488](https://github.com/sys27/xFunc/pull/488))
-* [#192](https://github.com/sys27/xFunc/issues/489) - Support for exponential form of a complex number. ([#490](https://github.com/sys27/xFunc/pull/490))
+* [#489](https://github.com/sys27/xFunc/issues/489) - Support for exponential form of a complex number. ([#490](https://github.com/sys27/xFunc/pull/490))
 
 ## xFunc v4.1.0-preview.36
 
