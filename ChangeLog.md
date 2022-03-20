@@ -2,6 +2,8 @@
 
 ## xFunc v4.1.0 (dev)
 
+## xFunc v4.1.0-preview.58
+
 * [#192](https://github.com/sys27/xFunc/issues/192) - Support for exponential form of a complex number. ([#488](https://github.com/sys27/xFunc/pull/488))
 * [#489](https://github.com/sys27/xFunc/issues/489) - Add basic simplification rules for Power and Temperature units. ([#490](https://github.com/sys27/xFunc/pull/490))
 * [#491](https://github.com/sys27/xFunc/issues/491) - Mass Units: `mg`, `g`, `kg`, `slugs`, `lb`, `t`, `oz`.
