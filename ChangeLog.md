@@ -8,7 +8,7 @@
 * [#489](https://github.com/sys27/xFunc/issues/489) - Add basic simplification rules for Power and Temperature units. ([#490](https://github.com/sys27/xFunc/pull/490))
 * [#491](https://github.com/sys27/xFunc/issues/491) - Mass Units: `mg`, `g`, `kg`, `slugs`, `lb`, `t`, `oz`.
 * [#514](https://github.com/sys27/xFunc/issues/514) - Length: `nm`, `µm`, `mm`, `cm`, `m`, `km`, `in`, `ft`, `yd`, `mi`, `nmi`, `chains`, `rods`, `au`, `ly`, `pc`. ([#519](https://github.com/sys27/xFunc/pull/519))
-* [#513](https://github.com/sys27/xFunc/issues/513) - Time: `μs`, `ms`, `s`, `min`, `hr`, `days`, `weeks`, `years`, add `ns`. [#521](https://github.com/sys27/xFunc/pull/521)
+* [#513](https://github.com/sys27/xFunc/issues/513) - Time: `μs`, `ms`, `s`, `min`, `hr`, `days`, `weeks`, `years`, add `ns`. ([#521](https://github.com/sys27/xFunc/pull/521))
 
 ## xFunc v4.1.0-preview.36
 
