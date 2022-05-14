@@ -1,6 +1,8 @@
 ## xFunc 4.1.0 (dev)
 
 * `Analyzer<TResult, TContext>` is abstract now.
+* UI moved to the separate repository [xFunc.UI](https://github.com/sys27/xFunc.UI).
+* The `xFunc.UnitConverter` project removed (unit conversion migrated to xFunc.Maths).
 
 ## xFunc 4.0.0
 
