@@ -2,6 +2,13 @@
 
 ## xFunc v4.1.0 (dev)
 
+* [#557](https://github.com/sys27/xFunc/issues/557) - Split xFunc UI to separate repository. ([#558](https://github.com/sys27/xFunc/pull/558))
+* [#553](https://github.com/sys27/xFunc/pull/553) - Add more cases to type analyzer (exception handling). ([#554](https://github.com/sys27/xFunc/pull/554))
+* [#544](https://github.com/sys27/xFunc/pull/544) - Add support of operations on different unit types. ([#545](https://github.com/sys27/xFunc/pull/545))
+* [#542](https://github.com/sys27/xFunc/pull/542) - Implement unit value comparison. ([#543](https://github.com/sys27/xFunc/pull/543))
+* [#516](https://github.com/sys27/xFunc/pull/516) - Volume: cm³, m³, l, in³, gal, ft³, yd³. ([#527](https://github.com/sys27/xFunc/pull/527))
+* [#515](https://github.com/sys27/xFunc/pull/515) - Area Units ([#523](https://github.com/sys27/xFunc/pull/523))
+
 ## xFunc v4.1.0-preview.58
 
 * [#192](https://github.com/sys27/xFunc/issues/192) - Support for exponential form of a complex number. ([#488](https://github.com/sys27/xFunc/pull/488))
