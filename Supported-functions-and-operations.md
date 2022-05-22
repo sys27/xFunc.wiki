@@ -156,6 +156,19 @@ x >> y | [RightShift.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/
 x <<= y | [LeftShiftAssign.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/LeftShiftAssign.cs)
 x >>= y | [RightShiftAssign.cs](https://github.com/sys27/xFunc/tree/master/xFunc.Maths/Expressions/Programming/RightShiftAssign.cs)
 
+### Units
+
+Name | Class | Example
+--- | --- | ---
+length | [LengthUnits/*](https://github.com/sys27/xFunc/tree/dev/xFunc.Maths/Expressions/Units/LengthUnits) | `nm`, `µm`, `mm`, `cm`, `m`, `km`, `in`, `ft`, `yd`, `mi`, `nmi`, `chains`, `rods`, `au`, `ly`, `pc`
+area | [AreaUnits/*](https://github.com/sys27/xFunc/tree/dev/xFunc.Maths/Expressions/Units/AreaUnits) | `1 mm^2`, `1 cm^2`, `1 m^2`, `1 km^2`, `1 ha`, `1 in^2`, `1 ft^2`, `1 yd^2`, `1 ac^2`, `1 mi^2`
+volume | [VolumeUnits/*](https://github.com/sys27/xFunc/tree/dev/xFunc.Maths/Expressions/Units/VolumeUnits) | `cm³`, `m³`, `l`, `in³`, `gal`, `ft³`, `yd³`
+mass | [MassUnits/*](https://github.com/sys27/xFunc/tree/dev/xFunc.Maths/Expressions/Units/MassUnits) | `mg`, `g`, `kg`, `lb`, `t`, `oz`
+power | [PowerUnits/*](https://github.com/sys27/xFunc/tree/dev/xFunc.Maths/Expressions/Units/PowerUnits) | `W`, `kW`, `hp`
+time | [TimeUnits/*](https://github.com/sys27/xFunc/tree/dev/xFunc.Maths/Expressions/Units/TimeUnits) | `μs`, `ms`, `s`, `min`, `hr`, `days`, `weeks`, `years`, `ns`
+temperature | [TemperatureUnits/*](https://github.com/sys27/xFunc/tree/dev/xFunc.Maths/Expressions/Units/TemperatureUnits) | `°C`, `°F`, `K`
+convert | [Convert.cs](https://github.com/sys27/xFunc/blob/dev/xFunc.Maths/Expressions/Units/Convert.cs) | `convert(10km, 'm')`
+
 ### Constants
 
 Name | Value | Alternative name
