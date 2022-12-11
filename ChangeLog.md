@@ -1,5 +1,9 @@
 # ChangeLog
 
+## xFunc v4.2.0 - dev
+
+* [#525](https://github.com/sys27/xFunc/issues/525) - Try Central Package Management ([#526](https://github.com/sys27/xFunc/issues/526)).
+
 ## xFunc v4.1.0
 
 * [#557](https://github.com/sys27/xFunc/issues/557) - Split xFunc UI to separate repository. ([#558](https://github.com/sys27/xFunc/pull/558))
