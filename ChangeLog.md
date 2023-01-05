@@ -2,7 +2,10 @@
 
 ## xFunc v4.2.0 - dev
 
+## xFunc v4.2.0-preview.2
+
 * [#525](https://github.com/sys27/xFunc/issues/525) - Try Central Package Management ([#526](https://github.com/sys27/xFunc/issues/526)).
+* [#608](https://github.com/sys27/xFunc/issues/608) - Variable names not case sensitive ([#613](https://github.com/sys27/xFunc/issues/613)).
 
 ## xFunc v4.1.0
 
