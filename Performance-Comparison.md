@@ -3,13 +3,13 @@
 ## Configuration
 
 ```ini
-BenchmarkDotNet=v0.12.1, OS=Windows 10.0.19042
-Intel Core i7-6700HQ CPU 2.60GHz (Skylake), 1 CPU, 8 logical and 4 physical cores
-.NET Core SDK=5.0.102
-  [Host]    : .NET Core 5.0.2 (CoreCLR 5.0.220.61120, CoreFX 5.0.220.61120), X64 RyuJIT
-  MediumRun : .NET Core 5.0.2 (CoreCLR 5.0.220.61120, CoreFX 5.0.220.61120), X64 RyuJIT
+BenchmarkDotNet=v0.13.2, OS=Windows 11 (10.0.22621.1555)
+12th Gen Intel Core i7-12700K, 1 CPU, 20 logical and 12 physical cores
+.NET SDK=7.0.203
+  [Host]    : .NET 7.0.5 (7.0.523.17405), X64 RyuJIT AVX2
+  MediumRun : .NET 7.0.5 (7.0.523.17405), X64 RyuJIT AVX2
 
-Job=MediumRun  Toolchain=.NET Core 5.0  IterationCount=15  
+Job=MediumRun  Toolchain=.NET 7.0  IterationCount=15  
 LaunchCount=2  WarmupCount=10  
 ```
 
@@ -20,12 +20,14 @@ LaunchCount=2  WarmupCount=10
 
 ## Processor
 
-Version | Method |             Mean |       Error |      StdDev |       Median |   Gen 0 | Gen 1 | Gen 2 |   Allocated |
--------:|------- |-----------------:|------------:|------------:|-------------:|--------:|------:|------:|------------:|
-  3.7.3 |  Parse |     166,581.4 ns | 3,603.25 ns | 5,167.67 ns | 165,893.9 ns | 20.2637 |     - |     - |     63770 B |
-  4.0.0 |  Parse | **24,604.93 ns** |  211.666 ns |  316.812 ns | 24,686.82 ns |  1.4954 |     - |     - |  **4760 B** |
-  3.7.3 |  Solve |     232,498.0 ns | 1,822.12 ns | 2,554.36 ns | 232,796.3 ns | 30.7617 |     - |     - |     96952 B |
-  4.0.0 |  Solve | **39,971.82 ns** |  429.773 ns |  643.265 ns | 40,253.51 ns |  3.3569 |     - |     - | **10673 B** |
+Version | Method |             Mean |       Error |      StdDev |   Gen 0 |  Gen 1 | Gen 2 |   Allocated |
+-------:|------- |-----------------:|------------:|------------:|--------:|-------:|------:|------------:|
+  3.7.3 |  Parse |      78,419.8 ns |   329.78 ns |   483.39 ns |  4.7607 | 0.1221 |     - |     63768 B |
+  4.0.0 |  Parse |    12,326.261 ns |  25.9143 ns |  38.7873 ns |  0.3510 |      - |     - |      4760 B |
+  4.2.0 |  Parse |     14,280.65 ns |   31.498 ns |   47.145 ns |  0.3510 |      - |     - |      4760 B |
+  3.7.3 |  Solve |     110,433.5 ns |   477.49 ns |   684.80 ns |  7.3242 | 0.1221 |     - |     96952 B |
+  4.0.0 |  Solve |    20,222.479 ns | 126.8572 ns | 189.8740 ns |  0.7935 |      - |     - |     10672 B |
+  4.2.0 |  Solve |     24,980.62 ns |  646.366 ns |  967.450 ns |  0.7935 |      - |     - |     10672 B |
 
 ## Differentiator
 
