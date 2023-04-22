@@ -39,10 +39,11 @@ Version |            Method |            Mean |     Error |     StdDev |  Gen 0 
 
 ## Simplifier
 
-Version |   Method |           Mean |        Error |       StdDev |       Median |  Gen 0 | Gen 1 | Gen 2 | Allocated |
--------:|--------- |---------------:|-------------:|-------------:|-------------:|-------:|------:|------:|----------:|
-  3.7.3 | Simplify | 3,631.3 ns |     18.64 ns |     27.32 ns |   3,622.1 ns | 0.0076 |     - |     - |  32 B |
-  4.0.0 | Simplify |   16,591.71 ns | 1,721.697 ns | 2,576.955 ns | 15,294.96 ns | 0.5341 |     - |     - |    1680 B |
+Version |   Method |           Mean |        Error |       StdDev |  Gen 0 | Gen 1 | Gen 2 | Allocated |
+-------:|--------- |---------------:|-------------:|-------------:|-------:|------:|------:|----------:|
+  3.7.3 | Simplify |     1,835.4 ns |     11.21 ns |     16.78 ns | 0.0019 |     - |     - |      32 B |
+  4.0.0 | Simplify |   5,803.574 ns |   57.0363 ns |   85.3693 ns | 0.1221 |     - |     - |    1680 B |
+  4.2.0 | Simplify |   11,440.32 ns |    16.215 ns |    22.195 ns | 0.1526 |     - |     - |    2064 B |
 
 ## TypeAnalyzer
 
@@ -61,10 +62,11 @@ Version |       Method |           Mean |     Error |    StdDev |       Median |
 
 ## Lexer/Parser Creation
 
-Version |     Method |         Mean |       Error |      StdDev |       Median |   Gen 0 | Gen 1 | Gen 2 | Allocated |
--------:|----------- |-------------:|------------:|------------:|-------------:|--------:|------:|------:|----------:|
-  3.7.3 | ParserCtor | 251,816.9 ns | 4,239.32 ns | 6,213.94 ns | 251,004.4 ns | 71.7773 |     - |     - |  225633 B |
-  4.0.0 | ParserCtor | 13.58 ns |    0.176 ns |    0.263 ns |     13.57 ns |  0.0255 |     - |     - |  80 B |
+Version |     Method |         Mean |       Error |      StdDev |   Gen 0 |  Gen 1 | Gen 2 | Allocated |
+-------:|----------- |-------------:|------------:|------------:|--------:|-------:|------:|----------:|
+  3.7.3 | ParserCtor | 113,291.9 ns |   628.47 ns |   921.21 ns | 17.0898 | 4.3945 |     - |  225632 B |
+  4.0.0 | ParserCtor |     13.58 ns |    0.176 ns |    0.263 ns |  0.0255 |      - |     - |      80 B |
+  4.2.0 | ParserCtor |    158.19 ns |    1.619 ns |    2.424 ns |  0.0880 | 0.0005 |     - |    1152 B |
 
 ## Matrix Multiplication
 
