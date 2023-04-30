@@ -114,13 +114,13 @@ LaunchCount=2  WarmupCount=10
 
 ## Converters
 
-|             Method |     Mean |    Error |   StdDev |   Median |   Gen0 | Allocated |
-|------------------- |---------:|---------:|---------:|---------:|-------:|----------:|
-|       AngleConvert | 186.9 ns |  2.19 ns |  3.27 ns | 187.0 ns | 0.0048 |      64 B |
-|       PowerConvert | 170.9 ns |  0.70 ns |  1.05 ns | 171.1 ns | 0.0060 |      80 B |
-| TemperatureConvert | 315.7 ns |  0.74 ns |  1.03 ns | 315.7 ns | 0.0119 |     160 B |
-|        MassConvert | 179.7 ns |  0.31 ns |  0.44 ns | 179.6 ns | 0.0060 |      80 B |
-|        AreaConvert | 225.5 ns |  1.56 ns |  2.33 ns | 225.1 ns | 0.0048 |      64 B |
-|      LengthConvert | 187.7 ns |  2.79 ns |  4.17 ns | 189.2 ns | 0.0060 |      80 B |
-|        TimeConvert | 241.0 ns | 25.11 ns | 36.81 ns | 207.9 ns | 0.0060 |      80 B |
-|      VolumeConvert | 242.6 ns |  5.20 ns |  7.62 ns | 248.1 ns | 0.0048 |      64 B |
+| Version |             Method |     Mean |    Error |   StdDev |   Median |   Gen0 | Allocated |
+| ------: |------------------- |---------:|---------:|---------:|---------:|-------:|----------:|
+|   4.2.0 |       AngleConvert | 186.9 ns |  2.19 ns |  3.27 ns | 187.0 ns | 0.0048 |      64 B |
+|   4.2.0 |       PowerConvert | 170.9 ns |  0.70 ns |  1.05 ns | 171.1 ns | 0.0060 |      80 B |
+|   4.2.0 | TemperatureConvert | 315.7 ns |  0.74 ns |  1.03 ns | 315.7 ns | 0.0119 |     160 B |
+|   4.2.0 |        MassConvert | 179.7 ns |  0.31 ns |  0.44 ns | 179.6 ns | 0.0060 |      80 B |
+|   4.2.0 |        AreaConvert | 225.5 ns |  1.56 ns |  2.33 ns | 225.1 ns | 0.0048 |      64 B |
+|   4.2.0 |      LengthConvert | 187.7 ns |  2.79 ns |  4.17 ns | 189.2 ns | 0.0060 |      80 B |
+|   4.2.0 |        TimeConvert | 241.0 ns | 25.11 ns | 36.81 ns | 207.9 ns | 0.0060 |      80 B |
+|   4.2.0 |      VolumeConvert | 242.6 ns |  5.20 ns |  7.62 ns | 248.1 ns | 0.0048 |      64 B |
