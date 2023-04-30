@@ -2,6 +2,8 @@
 
 ## xFunc v4.2.0 - dev
 
+* [#620](https://github.com/sys27/xFunc/issues/620) - Create Converter benchmarks / performance improvements ([#621](https://github.com/sys27/xFunc/issues/621), [#622](https://github.com/sys27/xFunc/issues/622)).
+
 ## xFunc v4.2.0-preview.2
 
 * [#525](https://github.com/sys27/xFunc/issues/525) - Try Central Package Management ([#526](https://github.com/sys27/xFunc/issues/526)).
