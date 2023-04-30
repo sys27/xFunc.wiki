@@ -1,4 +1,9 @@
-## xFunc 4.1.0 (dev)
+## xFunc 4.2.0 (dev)
+
+* `ComplexNumber` doesn't perform the strict comparison of floating point numbers (Real and Imaginary parts).
+* `AngleUnit` is `class` instead of `enum`.
+
+## xFunc 4.1.0
 
 * `Analyzer<TResult, TContext>` is abstract now.
 * UI moved to the separate repository [xFunc.UI](https://github.com/sys27/xFunc.UI).
