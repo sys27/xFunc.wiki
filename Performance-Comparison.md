@@ -111,3 +111,16 @@ LaunchCount=2  WarmupCount=10
 |   3.7.3 | TransposeMatrix | (8, 10) |   4,521.8 ns |   22.93 ns |   34.32 ns |   4,529.6 ns | 0.4501 |      - |     - |    5860 B |
 |   4.0.0 | TransposeMatrix | (8, 10) | 1,502.158 ns | 29.4853 ns | 43.2191 ns | 1,525.344 ns | 0.3757 | 0.0038 |     - |    4928 B |
 |   4.2.0 | TransposeMatrix | (8, 10) |  1,732.84 ns |   3.811 ns |   5.703 ns |  1,734.06 ns | 0.3757 | 0.0038 |     - |    4928 B |
+
+## Converters
+
+|             Method |     Mean |    Error |   StdDev |   Median |   Gen0 | Allocated |
+|------------------- |---------:|---------:|---------:|---------:|-------:|----------:|
+|       AngleConvert | 186.9 ns |  2.19 ns |  3.27 ns | 187.0 ns | 0.0048 |      64 B |
+|       PowerConvert | 170.9 ns |  0.70 ns |  1.05 ns | 171.1 ns | 0.0060 |      80 B |
+| TemperatureConvert | 315.7 ns |  0.74 ns |  1.03 ns | 315.7 ns | 0.0119 |     160 B |
+|        MassConvert | 179.7 ns |  0.31 ns |  0.44 ns | 179.6 ns | 0.0060 |      80 B |
+|        AreaConvert | 225.5 ns |  1.56 ns |  2.33 ns | 225.1 ns | 0.0048 |      64 B |
+|      LengthConvert | 187.7 ns |  2.79 ns |  4.17 ns | 189.2 ns | 0.0060 |      80 B |
+|        TimeConvert | 241.0 ns | 25.11 ns | 36.81 ns | 207.9 ns | 0.0060 |      80 B |
+|      VolumeConvert | 242.6 ns |  5.20 ns |  7.62 ns | 248.1 ns | 0.0048 |      64 B |
