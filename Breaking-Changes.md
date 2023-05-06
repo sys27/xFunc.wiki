@@ -12,7 +12,7 @@
 
 ## xFunc 4.0.0
 
-#### The grammar is changed: 
+**The grammar is changed:**
 * it is no longer "validated" by lexer/post processing, now it is a part of parsing process.
 * `:=`, `def`, `undef` operators are statements now (so, they cannot be used as a parameter of any expression, execpt: 'for', 'while', 'if' or standalone usage).
 * `for`, `while` functions are statements now.
@@ -20,7 +20,7 @@
 * `vector`/`matrix` prefix is no longer required to create a vector/matrix, like: `{1, 2}`.
 * functions should use parentheses (`(`, `)`), `{`, `}` is no longer supported.
 
-#### Lexer:
+**Lexer:**
 * The lexer post processing is removed.
 * The lexer factories are removed.
 * `Functions`, `Symbols`, `Operators` enums are removed.
@@ -29,7 +29,7 @@
 * Lexer and Tokens are removed from public API (see [#311](https://github.com/sys27/xFunc/issues/311), [#312](https://github.com/sys27/xFunc/issues/312)).
 * All Tokens are represented by single struct (see [#311](https://github.com/sys27/xFunc/issues/311)).
 
-#### Expressions:
+**Expressions:**
 * Expressions are **immutable** ([#331](https://github.com/sys27/xFunc/issues/331)). 
 * Precedence of operators are changed ([#343](https://github.com/sys27/xFunc/issues/343)).
 * Changed validation in expression constructors (no nulls, no empty arrays, strict parameter count).
@@ -49,7 +49,7 @@
 * The `Parent` property is removed from `IExpression` (see [#275](https://github.com/sys27/xFunc/issues/275)).
 * Inverse trigonometric/hyperbolic expression return radians, use conversion functions (`todegree`, etc) to get other units (see [#268](https://github.com/sys27/xFunc/issues/268)).
 
-#### Other:
+**Other:**
 * The expression factory is removed (moved to parser as internal part).
 * Removed support for `.NET Framework`. `xFunc.Maths`/`xFunc.UnitConverters` is [.NET Standard 2.1](https://docs.microsoft.com/en-us/dotnet/standard/net-standard).
 * Removed Ukranian localization.
