@@ -3,6 +3,7 @@
 * `ComplexNumber` doesn't perform the strict comparison of floating point numbers (Real and Imaginary parts).
 * `AngleUnit` is `class` instead of `enum`.
 * `Contains`/`ContainsKey` (`ParameterCollection`) doesn't check the constants collection anymore (see [#623](https://github.com/sys27/xFunc/issues/623)).
+* Removed russian localization (see [#625](https://github.com/sys27/xFunc/issues/625)).
 
 ## xFunc 4.1.0
 
