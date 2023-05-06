@@ -2,12 +2,13 @@
 
 * `ComplexNumber` doesn't perform the strict comparison of floating point numbers (Real and Imaginary parts).
 * `AngleUnit` is `class` instead of `enum`.
+* `Contains`/`ContainsKey` (`ParameterCollection`) doesn't check the constants collection anymore (see [#623](https://github.com/sys27/xFunc/issues/623)).
 
 ## xFunc 4.1.0
 
 * `Analyzer<TResult, TContext>` is abstract now.
 * UI moved to the separate repository [xFunc.UI](https://github.com/sys27/xFunc.UI).
-* The `xFunc.UnitConverter` project removed (unit conversion migrated to xFunc.Maths).
+* The `xFunc.UnitConverter` project was removed (unit conversion migrated to xFunc.Maths).
 
 ## xFunc 4.0.0
 
