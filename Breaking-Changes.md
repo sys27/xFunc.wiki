@@ -4,6 +4,12 @@
 * `AngleUnit` is `class` instead of `enum`.
 * `Contains`/`ContainsKey` (`ParameterCollection`) doesn't check the constants collection anymore (see [#623](https://github.com/sys27/xFunc/issues/623)).
 * Removed russian localization (see [#625](https://github.com/sys27/xFunc/issues/625)).
+* `UserFunction` was removed, partially replaced by `CallExpression` and `Lambda` (see [#628](https://github.com/sys27/xFunc/issues/628)).
+* `ParameterCollection` is renamed to `ExpressionParamaters`, and the old version of `ExpressionParameters` is removed.
+* `FunctionCollection` was removed, now `ExpressionParameters` can hold functions as well (see [#628](https://github.com/sys27/xFunc/issues/628)).
+* `->` and `=>` operators can be used only for lambda expressions, the implication and the equality operators can be used only by keywords: `impl` and `eq`.
+* `Define`/`Undefine` can accept only `Variable` instead of `IExpression`.
+* the grammar to define user function was changed from `f(x) := sin(x)` to `f := (x) => sin(x)`.
 
 ## xFunc 4.1.0
 
