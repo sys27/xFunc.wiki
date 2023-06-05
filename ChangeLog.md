@@ -5,6 +5,7 @@
 * [#620](https://github.com/sys27/xFunc/issues/620) - Create Converter benchmarks / performance improvements ([#621](https://github.com/sys27/xFunc/issues/621), [#622](https://github.com/sys27/xFunc/issues/622)).
 * [#623](https://github.com/sys27/xFunc/issues/623) - Use shared instance of constants in ParameterCollection ([#624](https://github.com/sys27/xFunc/issues/624)).
 * [#625](https://github.com/sys27/xFunc/issues/625) - Remove russian localization ([#626](https://github.com/sys27/xFunc/issues/626)).
+* [#628](https://github.com/sys27/xFunc/issues/628) - Create CallExpression / High-Order Functions ([#635](https://github.com/sys27/xFunc/issues/635)).
 
 ## xFunc v4.2.0-preview.2
 
