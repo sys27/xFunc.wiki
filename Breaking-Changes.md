@@ -1,5 +1,6 @@
 ## xFunc 4.2.0 (dev)
 
+* `xFunc.Maths` targets `.NET 6` instead of `.NET Standard 2.1`
 * `ComplexNumber` doesn't perform the strict comparison of floating point numbers (Real and Imaginary parts).
 * `AngleUnit` is `class` instead of `enum`.
 * `Contains`/`ContainsKey` (`ParameterCollection`) doesn't check the constants collection anymore (see [#623](https://github.com/sys27/xFunc/issues/623)).
