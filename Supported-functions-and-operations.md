@@ -5,7 +5,7 @@ Function (Operation) | Class | Alternative input | Remarks
 abs(x) | [Abs.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Abs.cs)
 x + y | [Add.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Add.cs)
 ceil(x) | [Ceil.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Ceil.cs)
-name := value | [Define.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Define.cs) | f(x) := sin(x), def(name, value)
+name := value | [Define.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Define.cs) | f := (x) => sin(x), def(name, value)
 deriv(f*, var, point) | [Derivate.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Derivate.cs) | | * - is required parameter. Defaults: var = "x", point = null.
 x / y | [Div.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Div.cs) 
 exp(x) | [Exp.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Exp.cs) | e
