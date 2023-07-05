@@ -7,6 +7,7 @@
 * [#625](https://github.com/sys27/xFunc/issues/625) - Remove russian localization ([#626](https://github.com/sys27/xFunc/issues/626)).
 * [#628](https://github.com/sys27/xFunc/issues/628) - Create CallExpression / High-Order Functions ([#635](https://github.com/sys27/xFunc/issues/635)).
 * [#641](https://github.com/sys27/xFunc/issues/641) - Reduce memory allocation and increase `ImmutableArray<T>` speed ([#640](https://github.com/sys27/xFunc/issues/640)).
+* [#304](https://github.com/sys27/xFunc/issues/304) - Parse assignment operators / 'if' function as expression instead of statement ([#642](https://github.com/sys27/xFunc/pull/642)).
 
 ## xFunc v4.2.0-preview.2
 
