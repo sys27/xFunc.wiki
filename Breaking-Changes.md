@@ -11,6 +11,9 @@
 * `->` and `=>` operators can be used only for lambda expressions, the implication and the equality operators can be used only by keywords: `impl` and `eq`.
 * `Define`/`Undefine` can accept only `Variable` instead of `IExpression`.
 * the grammar to define user function was changed from `f(x) := sin(x)` to `f := (x) => sin(x)`.
+* `Define` -> `Assign`, `Undefine` -> `Unassign`.
+* The `:=` operator and `assign`/`unassign` functions are parsed as expressions instead of statements (they can be used inside other expressions, for example: `1 + (x := 1)`/`(f := (x) => x)(2)`
+* The ability to parse the implicit mull operator (eg. `2x`) is removed. Now only `2 * x` is supported.
 
 ## xFunc 4.1.0
 
