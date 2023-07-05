@@ -1,6 +1,6 @@
 # ChangeLog
 
-## xFunc v4.2.0 - dev
+## xFunc v4.2.0
 
 * [#620](https://github.com/sys27/xFunc/issues/620) - Create Converter benchmarks / performance improvements ([#621](https://github.com/sys27/xFunc/issues/621), [#622](https://github.com/sys27/xFunc/issues/622)).
 * [#623](https://github.com/sys27/xFunc/issues/623) - Use shared instance of constants in ParameterCollection ([#624](https://github.com/sys27/xFunc/issues/624)).
