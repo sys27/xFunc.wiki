@@ -1,4 +1,4 @@
-## xFunc 4.2.0 (dev)
+## xFunc 4.2.0
 
 * `xFunc.Maths` targets `.NET 6` instead of `.NET Standard 2.1`
 * `ComplexNumber` doesn't perform the strict comparison of floating point numbers (Real and Imaginary parts).
