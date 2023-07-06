@@ -125,8 +125,8 @@ not(x) | [Not.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Express
 x and y | [And.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Bitwise/And.cs) | x & y
 x or y | [Or.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Bitwise/Or.cs) | x &#124; y
 x xor y | [XOr.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Bitwise/XOr.cs)
-x eq y | [Equality.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/Equality.cs) | x -> y; x => y
-x impl y | [Implication.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/Implication.cs) | x <-> y; x <=> y
+x eq y | [Equality.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/Equality.cs)
+x impl y | [Implication.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/Implication.cs)
 x nand y | [NAnd.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/NAnd.cs)
 x nor y | [NOr.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Logics/Expressions/NOr.cs)
 
