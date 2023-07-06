@@ -5,7 +5,7 @@ Function (Operation) | Class | Alternative input | Remarks
 abs(x) | [Abs.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Abs.cs)
 x + y | [Add.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Add.cs)
 ceil(x) | [Ceil.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Ceil.cs)
-name := value | [Define.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Define.cs) | f := (x) => sin(x), def(name, value)
+name := value | [Assign.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Assign.cs) | f := (x) => sin(x), assign(name, value)
 deriv(f*, var, point) | [Derivate.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Derivate.cs) | | * - is required parameter. Defaults: var = "x", point = null.
 x / y | [Div.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Div.cs) 
 exp(x) | [Exp.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Exp.cs) | e
@@ -28,7 +28,7 @@ sqrt(x) | [Sqrt.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expre
 trunc(x) | [Trunc.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Trunc.cs) | truncate(x)
 x - y | [Sub.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sub.cs)
 -x | [UnaryMinus.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/UnaryMinus.cs)
-undef(name) | [Undefine.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Undefine.cs)
+unassign(name) | [Unassign.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Unassign.cs)
 sign(x) | [Sign.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/Sign.cs)
 tobin(x) | [ToBin.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ToBin.cs)
 tooct(x) | [ToOct.cs](https://github.com/sys27/xFunc/blob/master/xFunc.Maths/Expressions/ToOct.cs)
