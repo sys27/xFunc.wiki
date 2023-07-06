@@ -8,9 +8,6 @@
 * [#628](https://github.com/sys27/xFunc/issues/628) - Create CallExpression / High-Order Functions ([#635](https://github.com/sys27/xFunc/issues/635)).
 * [#641](https://github.com/sys27/xFunc/issues/641) - Reduce memory allocation and increase `ImmutableArray<T>` speed ([#640](https://github.com/sys27/xFunc/issues/640)).
 * [#304](https://github.com/sys27/xFunc/issues/304) - Parse assignment operators / 'if' function as expression instead of statement ([#642](https://github.com/sys27/xFunc/pull/642)).
-
-## xFunc v4.2.0-preview.2
-
 * [#525](https://github.com/sys27/xFunc/issues/525) - Try Central Package Management ([#526](https://github.com/sys27/xFunc/issues/526)).
 * [#608](https://github.com/sys27/xFunc/issues/608) - Variable names not case sensitive ([#613](https://github.com/sys27/xFunc/issues/613)).
 
