@@ -1,5 +1,9 @@
 # ChangeLog
 
+## xFunc v4.3.0 (dev)
+
+* [#641](https://github.com/sys27/xFunc/issues/641) - Introduce `VectorValue`/`MatrixValue` ([#648](https://github.com/sys27/xFunc/pull/648)).
+
 ## xFunc v4.2.0
 
 * [#620](https://github.com/sys27/xFunc/issues/620) - Create Converter benchmarks / performance improvements ([#621](https://github.com/sys27/xFunc/issues/621), [#622](https://github.com/sys27/xFunc/issues/622)).
