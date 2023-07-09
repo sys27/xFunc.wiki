@@ -1,3 +1,8 @@
+## xFunc 4.3.0 (dev)
+
+* `MatrixIsInvalidException` -> `InvalidMatrixException`.
+* `Vector`/`Matrix` returns `VectorValue`/`MatrixValue` instead of `Vector`/`Matrix`.
+
 ## xFunc 4.2.0
 
 * `xFunc.Maths` targets `.NET 6` instead of `.NET Standard 2.1`
