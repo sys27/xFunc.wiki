@@ -4,6 +4,7 @@
 
 * [#641](https://github.com/sys27/xFunc/issues/641) - Introduce `VectorValue`/`MatrixValue` ([#648](https://github.com/sys27/xFunc/pull/648)).
 * [#131](https://github.com/sys27/xFunc/issues/131) - Support aliases for simplify, deriv and etc. ([#652](https://github.com/sys27/xFunc/pull/652)).
+* [#653](https://github.com/sys27/xFunc/issues/653) - Add support of function currying ([#661](https://github.com/sys27/xFunc/pull/661)).
 
 ## xFunc v4.2.0
 
