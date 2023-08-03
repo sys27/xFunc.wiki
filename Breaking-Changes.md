@@ -6,6 +6,7 @@
 * The grammar for `CallExpression`. Now you can use any expression as the function to call, eg. `deriv((x) => x ^ 2)(3)` because `deriv` returns a lambda, you can call it immediately. Previously, only user function and inline lambda expression were supported.
 * `ExpressionResult` is removed, partially replaced by `LambdaResult`.
 * `ResultTypes.Expression` and `ResultTypes.Lambda` are merged into `ResultTypes.Lambda`.
+* DotNet Tool has the `xfunc` name in the terminal (all letters are lowercase).
 * `NumberValue.NegativeInfinity` points to `double.NegativeInfinity` instead of `double.PositiveInfinity`.
 
 ## xFunc 4.2.0
