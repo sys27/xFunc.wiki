@@ -6,6 +6,7 @@
 * [#131](https://github.com/sys27/xFunc/issues/131) - Support aliases for simplify, deriv and etc. ([#652](https://github.com/sys27/xFunc/pull/652)).
 * [#653](https://github.com/sys27/xFunc/issues/653) - Add support of function currying ([#661](https://github.com/sys27/xFunc/pull/661)).
 * [#662](https://github.com/sys27/xFunc/issues/662) - The simplification of trigonometric and inverse trigonometric functions is not correct ([#665](https://github.com/sys27/xFunc/pull/665)).
+* [#663](https://github.com/sys27/xFunc/issues/663) - Add support of variables to factorial ([#669](https://github.com/sys27/xFunc/pull/669)).
 
 ## xFunc v4.2.0
 
