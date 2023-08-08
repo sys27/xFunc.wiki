@@ -8,6 +8,7 @@
 * `ResultTypes.Expression` and `ResultTypes.Lambda` are merged into `ResultTypes.Lambda`.
 * DotNet Tool has the `xfunc` name in the terminal (all letters are lowercase).
 * `NumberValue.NegativeInfinity` points to `double.NegativeInfinity` instead of `double.PositiveInfinity`.
+* The ability to parse the implicit mull operator (eg. 2x) is returned. 
 
 ## xFunc 4.2.0
 
