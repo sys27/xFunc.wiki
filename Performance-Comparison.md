@@ -3,11 +3,11 @@
 ## Configuration
 
 ``` ini
-BenchmarkDotNet=v0.13.2, OS=Windows 11 (10.0.22621.1555)
+BenchmarkDotNet v0.13.7, Windows 11
 12th Gen Intel Core i7-12700K, 1 CPU, 20 logical and 12 physical cores
-.NET SDK=7.0.203
-  [Host]    : .NET 7.0.5 (7.0.523.17405), X64 RyuJIT AVX2
-  MediumRun : .NET 7.0.5 (7.0.523.17405), X64 RyuJIT AVX2
+.NET SDK 7.0.306
+  [Host]    : .NET 7.0.9 (7.0.923.32018), X64 RyuJIT AVX2
+  MediumRun : .NET 7.0.9 (7.0.923.32018), X64 RyuJIT AVX2
 
 Job=MediumRun  Toolchain=.NET 7.0  IterationCount=15  
 LaunchCount=2  WarmupCount=10  
@@ -25,9 +25,11 @@ LaunchCount=2  WarmupCount=10
 |   3.7.3 | Parse  |   39,567.9 ns | 1,110.27 ns | 1,661.80 ns |   38,688.9 ns | 4.8218 | 0.1221 |     - |   63736 B |
 |   4.0.0 | Parse  |  9,128.180 ns | 272.8478 ns | 399.9368 ns |  9,416.379 ns | 0.3510 |      - |     - |    4760 B |
 |   4.2.0 | Parse  |  14,855.62 ns |  216.372 ns |  323.856 ns |  14,539.30 ns | 0.3510 |      - |     - |    4872 B |
+|   4.3.0 | Parse  |  10,434.04 ns |  113.693 ns |  170.171 ns |  10,454.28 ns | 0.3662 |      - |     - |    4848 B |
 |   3.7.3 | Solve  |   55,260.0 ns |   271.77 ns |   406.78 ns |   55,278.7 ns | 7.3853 | 0.1831 |     - |   96920 B |
 |   4.0.0 | Solve  | 15,319.497 ns |  47.8317 ns |  70.1111 ns | 15,294.940 ns | 0.7935 |      - |     - |   10672 B |
 |   4.2.0 | Solve  |  22,074.89 ns |   97.250 ns |  142.548 ns |  24,828.41 ns | 0.7935 |      - |     - |    9936 B |
+|   4.3.0 | Solve  |  15,683.42 ns |   59.627 ns |   89.247 ns |  15,696.91 ns | 0.7019 |      - |     - |    9552 B |
 
 ## Differentiator
 
