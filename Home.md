@@ -142,5 +142,4 @@ xFunc is released under MIT License.
 [Azure Pipelines](https://azure.microsoft.com/en-us/services/devops/pipelines/)  
 [Coverlet](https://github.com/coverlet-coverage/coverlet)  
 [ReportGenerator](https://github.com/danielpalme/ReportGenerator)  
-[xUnit](https://github.com/xunit/xunit)  
-[Moq](https://github.com/moq/moq4)
+[xUnit](https://github.com/xunit/xunit)
