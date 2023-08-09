@@ -1,4 +1,6 @@
-## xFunc 4.3.0 (dev)
+## xFunc 4.4.0 (dev)
+
+## xFunc 4.3.0
 
 * `MatrixIsInvalidException` -> `InvalidMatrixException`.
 * `Vector`/`Matrix` returns `VectorValue`/`MatrixValue` instead of `Vector`/`Matrix`.
