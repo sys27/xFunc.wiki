@@ -1,6 +1,10 @@
 # ChangeLog
 
-## xFunc v4.3.0 (dev)
+## xFunc v4.4.0 (dev)
+
+* [#680](https://github.com/sys27/xFunc/issues/680) - Remove Moq. ([#651](https://github.com/sys27/xFunc/pull/651)).
+
+## xFunc v4.3.0
 
 * [#641](https://github.com/sys27/xFunc/issues/641) - Introduce `VectorValue`/`MatrixValue` ([#648](https://github.com/sys27/xFunc/pull/648)).
 * [#131](https://github.com/sys27/xFunc/issues/131) - Support aliases for simplify, deriv and etc. ([#652](https://github.com/sys27/xFunc/pull/652)).
